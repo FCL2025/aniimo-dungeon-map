@@ -5,8 +5,8 @@
   const change = (id, value) => { el(id).value = value; el(id).dispatchEvent(new Event('change', { bubbles: true })); };
   const wheel = (id, deltaY, options = {}) => el(id).dispatchEvent(new WheelEvent('wheel', { deltaY, bubbles: true, cancelable: true, ...options }));
   await window.desktopReady;
-  assert(DUNGEON_DATA.maps.length === 12, 'Expected twelve maps');
-  assert(document.querySelectorAll('[data-game-mode="pve"] [data-category]').length === 9, 'Expected nine PVE categories');
+  assert(DUNGEON_DATA.maps.length === 22, 'Expected 22 maps');
+  assert(document.querySelectorAll('[data-game-mode="pve"] [data-category]').length === 10, 'Expected ten PVE categories');
   for (const difficulty of ['5', '6']) {
     change('map', '20031'); change('difficulty', difficulty);
     el('none').click(); document.querySelector('[data-category="rock_boss"]').click();
@@ -57,7 +57,7 @@
   drag = { x: point.clientX, y: point.clientY, tx, ty };
   el('map-canvas').dispatchEvent(new PointerEvent('pointerup', point));
   assert(selected?.id === target.id, 'Enlarged hit area failed');
-  const summary = { maps: 0, combinations: 0, categories: 9, wheel: true, iconScale: true, enlargedHitArea: true };
+  const summary = { maps: 0, combinations: 0, categories: 10, wheel: true, iconScale: true, enlargedHitArea: true };
   for (const map of DUNGEON_DATA.maps) {
     change('map', map.id);
     const loaded = new Image(); loaded.src = map.image; await loaded.decode();

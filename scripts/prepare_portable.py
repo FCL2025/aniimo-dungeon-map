@@ -6,6 +6,7 @@ import shutil
 from app_icons import stage_app_icons
 from build_viewer import CATEGORIES, PVP_CATEGORIES, active_map_ids, display_pins, display_icons, stage_pvp
 from analyze_portal_geometry import portal_geometry
+from parse_dungeon_data import BOSS_TYPES
 from build_routes import build as build_routes
 from build_i18n import stage_i18n
 from build_loot_ranking import stage_loot_ranking
@@ -25,7 +26,7 @@ source = ROOT/'exports/grab-eggs-data'
 scenes = json.loads((source/'source-tables.json').read_text(encoding='utf8'))['scenes']
 policy = json.loads((source/'display-policy.json').read_text(encoding='utf8'))['scope']
 assert policy['kind'] == 'dungeon' and policy['loadLayerTextures'] is False
-assert policy['monsterTypeIds'] == [11001200090, 11080000101]
+assert policy['monsterTypeIds'] == sorted(BOSS_TYPES)
 allowed = set(active_map_ids(source))
 map_output = (OUTPUT/'maps').resolve()
 for old_map in (OUTPUT/'maps').glob('*.png'):
@@ -73,9 +74,9 @@ html = html.replace('<title>搶蛋地圖 · 點位解析</title>', '<title>伊�
 html = html.replace('<body>', '<body class="desktop-app">')
 html = html.replace('<link rel="stylesheet" href="viewer.css">', '<link rel="stylesheet" href="viewer.css"><link rel="stylesheet" href="desktop.css"><link rel="stylesheet" href="update.css"><link rel="stylesheet" href="recognition.css"><link rel="stylesheet" href="manual-map.css">')
 html = html.replace('<aside>', '<aside id="sidebar" aria-label="地圖與篩選設定">')
-html = html.replace('PVE 資源 3595896 · PVP 資源 3846247',
-                    f'版本 {VERSION} · PVE {RESOURCE_VERSION} · PVP {PVP_RESOURCE_VERSION}')
-html = html.replace('<footer>', '<button id="help-button" type="button">說明</button><footer>', 1)
+html = html.replace('id="resource-versions"></footer>',
+                    f'id="resource-versions">版本 {VERSION} · PVE {RESOURCE_VERSION} · PVP {PVP_RESOURCE_VERSION}</footer>')
+html = html.replace('<footer id="resource-versions">', '<button id="help-button" type="button">說明</button><footer id="resource-versions">', 1)
 html = html.replace('<div><span class="eyebrow" id="map-id"></span><h2 id="map-title"></h2></div>', '''<div class="mapbar-start"><button id="sidebar-toggle" aria-expanded="true" aria-controls="sidebar" aria-label="收合側欄" title="收合側欄"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/><path class="sidebar-arrow" d="m16 9-3 3 3 3"/></svg></button><div class="map-heading"><span class="eyebrow" id="map-id"></span><div class="session-heading"><h2 id="map-title"></h2><span id="live-status" role="status"></span></div></div></div>''')
 html = html.replace('<div class="tools">', '<div class="tools"><button id="recognition-button" class="live-switch" role="switch" aria-checked="false">辨識：關</button><button id="manual-map-button" type="button" aria-haspopup="dialog" aria-controls="manual-map-dialog"></button><button id="tracking-button" class="live-switch" role="switch" aria-checked="false">追蹤：關</button><button id="topmost" aria-pressed="true">置頂：開</button><button id="compact" aria-pressed="false">地圖模式</button>')
 notice_start = html.index('  <p class="notice">')

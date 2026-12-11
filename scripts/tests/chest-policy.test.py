@@ -5,17 +5,17 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from build_viewer import SOURCE, display_pins
+from build_viewer import SOURCE, active_map_ids, display_pins
 
 
 class ChestPolicyTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.maps = [json.loads(p.read_text(encoding='utf8')) for p in (SOURCE / 'maps').glob('*.json')]
+        cls.maps = [json.loads((SOURCE / 'maps' / f'{mid}.json').read_text(encoding='utf8')) for mid in active_map_ids()]
         cls.sources = json.loads((SOURCE / 'source-tables.json').read_text(encoding='utf8'))
 
     def test_all_maps_keep_only_high_tier_chests_and_supported_keys(self):
-        self.assertEqual(len(self.maps), 33)
+        self.assertEqual(len(self.maps), 22)
         for record in self.maps:
             original = {p['id']: p for p in record['pins']}
             for pin in display_pins(record['pins']):

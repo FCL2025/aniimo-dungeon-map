@@ -1,7 +1,7 @@
 {
   "id": 20032,
   "name": "抢蛋大作战_随机地宫032号",
-  "reference": "3(左梯下右).jpg",
+  "reference": "",
   "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20032.png",
   "displayMode": "single_base_map",
   "size": [
@@ -111,7 +111,8 @@
       ],
       "templateId": 91062053,
       "supplementalSandboxIds": [
-        91406864
+        91406864,
+        91559082
       ]
     },
     {
@@ -328,12 +329,11 @@
         91145700,
         91145732,
         91181197,
-        91325929
+        91325929,
+        91389627
       ],
       "templateId": 91062057,
-      "supplementalSandboxIds": [
-        91389627
-      ]
+      "supplementalSandboxIds": []
     },
     {
       "id": 9,
@@ -369,7 +369,8 @@
       ],
       "templateId": 91062053,
       "supplementalSandboxIds": [
-        91406864
+        91406864,
+        91559082
       ]
     },
     {
@@ -416,12 +417,11 @@
         91144795,
         91144796,
         91144797,
-        91323572
+        91323572,
+        91389330
       ],
       "templateId": 91058907,
-      "supplementalSandboxIds": [
-        91389330
-      ]
+      "supplementalSandboxIds": []
     },
     {
       "id": 11,
@@ -991,11 +991,11 @@
         91176289,
         91176330,
         91340157,
-        91340159
+        91340159,
+        91389608
       ],
       "templateId": 91051617,
       "supplementalSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1043,7 +1043,9 @@
         91321711
       ],
       "templateId": 91062039,
-      "supplementalSandboxIds": []
+      "supplementalSandboxIds": [
+        91558974
+      ]
     },
     {
       "id": 30,
@@ -1580,10 +1582,8 @@
         1592.510460251046,
         1274.3191489361702
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -11808,8 +11808,8 @@
         857.318,
         623.0102
       ],
-      "provenance": "template_supplement",
-      "templateId": 91062057,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -11854,8 +11854,8 @@
         826.6519,
         589.6757
       ],
-      "provenance": "template_supplement",
-      "templateId": 91062057,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 11001200090,
@@ -16821,8 +16821,8 @@
         498.9155,
         865.7268
       ],
-      "provenance": "template_supplement",
-      "templateId": 91058907,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -16867,8 +16867,8 @@
         491.2795,
         843.5447
       ],
-      "provenance": "template_supplement",
-      "templateId": 91058907,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 11001200090,
@@ -23940,8 +23940,8 @@
         995.7431,
         1148.9472
       ],
-      "provenance": "template_supplement",
-      "templateId": 91051617,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,

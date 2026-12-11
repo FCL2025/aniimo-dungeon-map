@@ -2,7 +2,7 @@
 
 玩家操作方式見 [使用指南](../README.md)。本文件說明本地建置、封裝與驗證流程。
 
-應用使用 Rust + Tauri 2，目標平台為 Windows x64。建置資料來源為 `exports/grab-eggs-data`、`exports/grab-eggs-dungeons` 與 `exports/pvp-map`。惡夢／混沌地圖池的 12 張地宮底圖、直接引用點位、房間模組補充點與人物追蹤所需檔案，以及 PVP 的六張區域地圖與候選標記，會內嵌於 EXE。
+應用使用 Rust + Tauri 2，目標平台為 Windows x64。建置資料來源為 `exports/grab-eggs-data`、`exports/grab-eggs-dungeons` 與 `exports/pvp-map`。惡夢／混沌地圖池的 22 張地宮底圖、直接引用點位、房間模組補充點與人物追蹤所需檔案，以及 PVP 的六張區域地圖與候選標記，會內嵌於 EXE。
 
 ## 建置環境
 
@@ -61,7 +61,6 @@ Defender 檢查要求 Normal 模式與 48 小時內的安全性情報，結果�
 
 ```powershell
 .\scripts\verify_windows_security.ps1 -Path '.\dist\github-release-v0.2.50\AniimoDungeonMap.exe' -ReportPath '.\dist\windows-security-check.json'
-.\.venv\Scripts\python.exe -X utf8 scripts\tests\release-integrity.test.py
 ```
 
 無 `-RequireSignature` 時可記錄既有未簽章版本的掃描結果；有簽章但驗證失敗時仍會失敗。報告的 `passed` 只表示本次檢查通過，不代表 SmartScreen 或其他電腦已信任程式。重現下載警告需在乾淨 Windows 測試環境，以瀏覽器下載正式 Release 並保留來源標記後啟動；PowerShell 下載／本機編譯／`--hidden` 測試不能取代這項驗證。

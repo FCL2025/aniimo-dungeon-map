@@ -1,0 +1,909 @@
+{
+  "source": {
+    "version": "4157649",
+    "source": "F:\\Pawprint\\Aniimo\\game\\Aniimo_Data\\cvs\\res\\uab\\win\\DefaultPackage\\ManifestFiles\\PackageManifest_DefaultPackage_4157649.bytes",
+    "sha256": "51c58de1c3ab7033009251582fca60a4227aaa2b936b739f9f0f67b23bfeadc5",
+    "asset_count": 310851,
+    "bundle_count": 14515
+  },
+  "maps": {
+    "20031": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20031.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "b7e4c2ba40d10a2b31b3e380e7b9b0078ecf788497d76d45093a34b36514decd",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20032": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20032.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "a82e492d897d5faf0a8b199153f63dfcde89c5f96cacaa9434f3b720bfffd537",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20033": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20033.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "2a8b042b1aedd9dda9cfc63315ca0b1c171cdff597f481a57a1de5ac6591248c",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20034": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20034.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "df09650da8d3bd5f2c6097ddba7633cdd2ed45f0222ab0fa5d08cf123e78f6c4",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20035": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20035.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "c35375db269ac9e2cf3da369c46594ccdb1c1cf6a40827b07094c0c62a59d8d6",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20036": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20036.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "b2278e2392fcb2feac7f2037dec8b461b85df858482afa51afae2432988f336c",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20037": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20037.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "95e74a97227a2105f327c2f891dce29fe550f852d268021a3a8b04540270cf10",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20038": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20038.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "cd1233f18464b61f83c0a92155ec72af34575d5705ed17539168a7f0b14ae5cb",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20039": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20039.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "68e1daafadd78543aac7d4f669a202ffb754a08905464df45475c7834fc4639d",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20040": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20040.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "8922433dcd4bf8f737fdce5e193c73ed3a3c926d36c81017bd6085d7614f361a",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20061": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20061.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "b1d407c76751bb1ca40d494b4a613c60454ee1da16e2bffef115347cc3936cc0",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20062": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20062.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "d95431084e746dd8643ffd911f53c8c9c24e59c617dc74abe2589235ebacea73",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_0.uab",
+          "hash": "9b9c7e98ecd81f5b5d1838b0efd87dc5"
+        },
+        {
+          "name": "mres_xgui_panel_expng_1.uab",
+          "hash": "7b6a679919dacafaeba38ff6c76ba130"
+        },
+        {
+          "name": "mres_xgui_panel_expng_2.uab",
+          "hash": "443e6ca247ef19fe81b462adcbb6314f"
+        },
+        {
+          "name": "mres_xgui_panel_expng_3.uab",
+          "hash": "e00819cf12a6ddfaf3d329c56b0f85a4"
+        },
+        {
+          "name": "mres_xgui_panel_expng_4.uab",
+          "hash": "38ef4453e62294723ed025eaa6b6b0fa"
+        },
+        {
+          "name": "mres_xgui_panel_expng_5.uab",
+          "hash": "963db580b8c2d41db006c73963c24913"
+        },
+        {
+          "name": "mres_xgui_panel_expng_6.uab",
+          "hash": "39b801d143258b569d999983f760db43"
+        }
+      ]
+    },
+    "20071": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20071.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "33162b75b9dd97fd6600f9d38f4eb7609c33e80c6a30cb86c653fd0c01748280",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20072": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20072.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "ee3420f4ab76a9d362b3e4d742632b18bb6abce1308a794bb3f1390eddf6023b",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20073": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20073.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "ce76ad6b28ef07c5d7f22840af651af961110f5e9b9ab17a0218f8985ac0cc30",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20074": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20074.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "7feb93dd6f6f6300718a8b253a361843c8f26811a751b8c04f99357aae3e4824",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20075": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20075.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "e319e339f417d751d5fb65bfdaef04c2ad41ec4e1ce152be28f437ea45876d70",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20076": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20076.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "36836cf8327561b37601aaaf52ce66d38fd0bbb49c30efb46d0449de0eba1d28",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20077": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20077.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "34f3a01b01d112fff24f4a58ff8444ec6e4090e7cd37695f9759a85880e02c4c",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20078": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20078.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "3aba1a9cc54972c618321daf99f52c8d6f515ed5999ec5b767e9b8532c378cb3",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20079": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20079.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "08b6f0b205a5df011b4fd7d0aae7722f02f6853a317c0f43d8c999edd0df7913",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    },
+    "20080": {
+      "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20080.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "tiles": 64,
+      "sha256": "1794e1fabfee44775e0a2a59da8422851b68ae5fc2a80ff30e9829f17b5e464c",
+      "bundles": [
+        {
+          "name": "mres_xgui_panel_expng_10.uab",
+          "hash": "a15927314984f986413504d7d3a86af3"
+        },
+        {
+          "name": "mres_xgui_panel_expng_11.uab",
+          "hash": "050a17603a5e2dc35374ad98b2ca6110"
+        },
+        {
+          "name": "mres_xgui_panel_expng_12.uab",
+          "hash": "4d8de807bbdcbbd3b6b607044f1b3702"
+        },
+        {
+          "name": "mres_xgui_panel_expng_13.uab",
+          "hash": "1a6ffa0b42bedae24f2c54b43d841b0e"
+        },
+        {
+          "name": "mres_xgui_panel_expng_14.uab",
+          "hash": "a58eb5efc3e7308a88ee1c3461b23870"
+        },
+        {
+          "name": "mres_xgui_panel_expng_7.uab",
+          "hash": "8a0e82d10378d1570e2e9130a51395a6"
+        },
+        {
+          "name": "mres_xgui_panel_expng_8.uab",
+          "hash": "6ea0d5438b79c1bb7183d6ad7b69a830"
+        },
+        {
+          "name": "mres_xgui_panel_expng_9.uab",
+          "hash": "4e4902a388ee49183cfd05c6a55cade5"
+        }
+      ]
+    }
+  }
+}

@@ -19,6 +19,7 @@ def active_map_ids():
     pool = json.loads((ROOT/'exports/grab-eggs-data/map-pool.json').read_text(encoding='utf8'))
     return pool['mapIds']
 STEP = 8
+TARGET_GLASS = 4
 EXTRA_BUDGET = .15
 DOOR_BUDGET = .15
 
@@ -209,8 +210,8 @@ def prepare_plan(record, floor, supplements, start, end):
     matrix = [[distances.get(node, math.inf) for node in nodes] for distances, _ in searches]
     reachable = [i for i in range(1, len(nodes)-1) if math.isfinite(matrix[0][i]) and math.isfinite(matrix[i][-1])]
     omitted.extend(checkpoints[i]['id'] for i in range(1, len(nodes)-1) if i not in reachable)
-    if len(reachable) < 4:
-        raise ValueError(f'{record["id"]}: fewer than four reachable unlocked chests: {len(reachable)}')
+    if not reachable:
+        raise ValueError(f'{record["id"]}: no reachable unlocked glass chest')
     keep = [0, *reachable, len(nodes)-1]
     checkpoints, nodes, searches = ([items[i] for i in keep] for items in (checkpoints, nodes, searches))
     matrix = [[matrix[i][j] for j in keep] for i in keep]
@@ -222,8 +223,9 @@ def prepare_plan(record, floor, supplements, start, end):
 def plan(record, floor, prepared, budget_baseline=None):
     checkpoints, nodes, searches, tours, glass, doors, omitted = (
         prepared[key] for key in ('checkpoints', 'nodes', 'searches', 'tours', 'glass', 'doors', 'omitted'))
-    baseline = tours[4][0] if budget_baseline is None else budget_baseline
-    feasible = [n for n, (cost, _) in tours.items() if n >= 4 and cost <= baseline*(1+EXTRA_BUDGET)]
+    target = min(TARGET_GLASS, len(checkpoints)-2)
+    baseline = tours[target][0] if budget_baseline is None else budget_baseline
+    feasible = [n for n, (cost, _) in tours.items() if n >= target and cost <= baseline*(1+EXTRA_BUDGET)]
     if not feasible:
         return None
     count = max(feasible)
@@ -267,8 +269,7 @@ def plan(record, floor, prepared, budget_baseline=None):
                                 if any({a,b} == set(link['nodes']) for a,b in zip(branch, branch[1:]))])
     return dict(start=prepared['start'], end=prepared['end'],
                 chestCount=count, points=simplify(walk, floor), stops=stops,
-                distancePixels=round(length, 2), shortestFourPixels=round(baseline, 2),
-                scenarioShortestFourPixels=round(tours[4][0], 2),
+                distancePixels=round(length, 2),
                 optionalDoor=optional, estimated=True, omittedPinIds=omitted,
                 stairs=[{k:v for k,v in link.items() if k != 'nodes'} for link in floor.stair_links
                         if any({a,b} == set(link['nodes']) for a,b in zip(walk, walk[1:]))])
@@ -343,7 +344,8 @@ def plan_variants(record, floor, supplements):
     for value in prepared.values():
         assert [p['id'] for p in value['checkpoints'][1:-1]] == [p['id'] for p in sample['checkpoints'][1:-1]]
         value['subsets'] = shortest_tours(value['matrix'], count, by_mask=True)
-    baseline = min(value['tours'][4][0] for value in prepared.values())
+    target = min(TARGET_GLASS, count)
+    baseline = min(value['tours'][target][0] for value in prepared.values())
     originals = [plan(record, floor, value, baseline) for value in prepared.values()]
     seed = min((r for r in originals if r), key=lambda r: (
         -r['chestCount'], -bool(r['optionalDoor']),
@@ -358,7 +360,7 @@ def plan_variants(record, floor, supplements):
         return value, value['subsets'][mask]
 
     subsets = {mask: best_tour(mask)[1] for mask in sample['subsets']}
-    masks = paired_masks(subsets, seed_mask, count)
+    masks = (seed_mask,) if count == 1 else paired_masks(subsets, seed_mask, count)
     selections, branches = {}, {}
     for start in ('auto', 'entrance', 'exit'):
         selections[start], branches[start] = {}, {}
@@ -370,15 +372,21 @@ def plan_variants(record, floor, supplements):
 
     # Reserve the same door for every starting portal, so two people can choose
     # different starts without being sent to the same chest or locked room.
-    doors = {n: set.intersection(*(set(v[n]) for v in branches.values())) for n in ('1', '2')}
-    candidates = [(a, b) for a in [None, *sorted(doors['1'])] for b in [None, *sorted(doors['2'])]
-                  if (a is None or a != b) and
-                  abs(masks[0].bit_count()+int(a is not None)-masks[1].bit_count()-int(b is not None)) <= 1]
-    chosen = min(candidates, key=lambda pair: (
-        -sum(room is not None for room in pair),
+    doors = [set.intersection(*(set(v[str(n)]) for v in branches.values()))
+             for n in range(1, len(masks)+1)]
+
+    def balanced(rooms):
+        assigned = [mask.bit_count() + (room is not None) for mask, room in zip(masks, rooms)]
+        return max(assigned) - min(assigned) <= 1
+
+    candidates = [rooms for rooms in itertools.product(*([None, *sorted(room_ids)] for room_ids in doors))
+                  if len(set(r for r in rooms if r is not None)) == sum(r is not None for r in rooms)
+                  and balanced(rooms)]
+    chosen = min(candidates, key=lambda rooms: (
+        -sum(room is not None for room in rooms),
         sum(branches[start][str(n)][room]['detourPixels'] for start in branches
-            for n, room in enumerate(pair, 1) if room is not None),
-        tuple(-1 if room is None else room for room in pair)))
+            for n, room in enumerate(rooms, 1) if room is not None),
+        tuple(-1 if room is None else room for room in rooms)))
     for start, pair in selections.items():
         for n, room in enumerate(chosen, 1):
             pair[str(n)]['optionalDoor'] = branches[start][str(n)].get(room)
@@ -416,7 +424,7 @@ def build(output=ROOT/'app/routes.json', previews=None):
                 draw.ellipse((x-19, y-19, x+19, y+19), fill='#172731', outline='#87e4f4', width=3)
                 draw.text((x, y), str(n), fill='white', font=font, anchor='mm')
             preview.save(previews/f'route-{mid}-{number}.png')
-    result = dict(version=3, policy=dict(targetGlassPerRoute=4, maxChestCountDifference=1,
+    result = dict(version=3, policy=dict(targetGlassPerRoute=TARGET_GLASS, maxChestCountDifference=1,
                  sharedChestRooms=False, sharedDoorRooms=False, ownershipIndependentOfStart=True,
                  orangeDetourRatio=DOOR_BUDGET, orangeDetourWorldLimit=90, gridPixels=STEP,
                  navigation='visible-floor-raster', spawnGuarantee=False,

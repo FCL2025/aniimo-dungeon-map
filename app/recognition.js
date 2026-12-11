@@ -33,7 +33,7 @@
     if(lastResult?.selected)return {code:'confirmation_pending',text:`目前候選地宮 ${lastResult.selected} 有 ${lastResult.previewMatches} 個吻合點，尚待門位交叉確認或更明確的地形。`};
     if(lastScreen&&!lastScreen.mapOpen)return {code:'m_map_not_detected',text:'畫面已擷取，但 M 地圖標題與返回圖示均未通過檢查；可能是語系、UI 比例或擷取範圍不同。'};
     if(mapBusy)return {code:'matching_in_progress',text:'已收到 M 地圖畫面，辨識引擎仍在比對地形。'};
-    if(lastResult)return {code:'no_terrain_match',text:'已偵測到 M 地圖，但沒有候選同時達到 6 個吻合點與 2 個地形區塊；也請確認目前地宮屬於支援的 12 張。'};
+    if(lastResult)return {code:'no_terrain_match',text:'已偵測到 M 地圖，但沒有候選同時達到 6 個吻合點與 2 個地形區塊；也請確認目前地宮在選單內。'};
     return {code:'waiting_for_match',text:'已偵測到 M 地圖，正在等待辨識引擎處理畫面。'};
   }
   async function recordDiagnostic(event,error=null){
@@ -73,7 +73,7 @@
     message(m('recognition.failed'),I18n.error(error));renderSwitch();syncCapture().catch(captureFailure);
   }
   function initializeMap(){
-    if(mapWorker)return;message(m('recognition.loading'),m('recognition.loadingMaps'));
+    if(mapWorker)return;message(m('recognition.loading'),m('recognition.loadingMaps',{count:DUNGEON_DATA.maps.length}));
     lastResult=null;lastScreen=null;lastFrame=null;diagnosticPath=null;b(el('recognition-log'),'');
     mapAttemptStartedAt=Date.now();nextDiagnosticAt=mapAttemptStartedAt+5000;diagnosticCount=0;
     attemptCaptured=stats.captured;attemptAnalyzed=stats.analyzed;mapProgress=null;mapRequestStartedAt=0;lastCaptureMessage=null;

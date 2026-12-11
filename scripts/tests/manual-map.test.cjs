@@ -1,7 +1,6 @@
 const {test}=require('node:test'),assert=require('node:assert/strict');
 const {vector,direction,candidates,distanceHint}=require('../../app/manual-map-core.js');
 const ids=require('../../exports/grab-eggs-data/map-pool.json').mapIds;
-// Current scene exports include the rebuilt 20031 and both new scenes.
 const maps=ids.map(id=>{
   const record=require(`../../exports/grab-eggs-data/maps/${id}.json`);
   return {id,portalGeometry:Object.fromEntries(['entrance','exit'].map(kind=>{
@@ -11,20 +10,22 @@ const maps=ids.map(id=>{
 });
 const matching=dir=>candidates(maps,dir).map(map=>map.id);
 const at=angle=>({portalGeometry:{entrance:[100,100],exit:[100+100*Math.cos(angle*Math.PI/180),100+100*Math.sin(angle*Math.PI/180)]}});
-test('all twelve current maps retain their primary directions, including rebuilt 20031',()=>{
+test('all current maps use their expected primary directions',()=>{
   assert.deepEqual(Object.fromEntries(maps.map(map=>[map.id,direction(map)])),{
     20031:'upLeft',20032:'right',20033:'right',20034:'down',20035:'upRight',20036:'left',
-    20037:'downRight',20038:'upRight',20039:'up',20040:'left',20061:'downLeft',20062:'upLeft'
+    20037:'downRight',20038:'upRight',20039:'up',20040:'left',20061:'downLeft',20062:'upLeft',
+    20071:'down',20072:'down',20073:'left',20074:'upLeft',20075:'right',20076:'right',
+    20077:'up',20078:'down',20079:'up',20080:'up'
   });
 });
 test('boundary candidates remain findable from both plausible directions, primary maps first',()=>{
-  assert.deepEqual(matching('right'),[20032,20033,20037,20038]);
-  assert.deepEqual(matching('downRight'),[20037,20034]);
-  assert.deepEqual(matching('down'),[20034,20061]);
+  assert.deepEqual(matching('right'),[20032,20033,20075,20076,20037,20038]);
+  assert.deepEqual(matching('downRight'),[20037,20034,20078]);
+  assert.deepEqual(matching('down'),[20034,20071,20072,20078,20061]);
   assert.deepEqual(matching('downLeft'),[20061,20036]);
-  assert.deepEqual(matching('left'),[20036,20040]);
-  assert.deepEqual(matching('upLeft'),[20031,20062]);
-  assert.deepEqual(matching('up'),[20039]);
+  assert.deepEqual(matching('left'),[20036,20040,20073]);
+  assert.deepEqual(matching('upLeft'),[20031,20062,20074,20077]);
+  assert.deepEqual(matching('up'),[20039,20077,20079,20080]);
   assert.deepEqual(matching('upRight'),[20035,20038]);
   assert.deepEqual(matching(null),ids);
   assert.deepEqual(matching('invalid'),[]);
@@ -50,8 +51,10 @@ test('relative geometry is invariant to translation and uniform zoom',()=>{
 });
 test('distance labels distinguish near-parallel maps without implying tiny differences matter',()=>{
   assert.deepEqual(Object.fromEntries(maps.map(map=>[map.id,distanceHint(map,maps)])),{
-    20031:null,20032:'nearer',20033:'farther',20034:null,20035:'farther',20036:null,
-    20037:null,20038:'nearer',20039:null,20040:null,20061:null,20062:null
+    20031:null,20032:'nearer',20033:null,20034:'nearer',20035:'farther',20036:'nearer',
+    20037:null,20038:'nearer',20039:null,20040:null,20061:null,20062:null,
+    20071:null,20072:null,20073:'farther',20074:null,20075:null,20076:'farther',
+    20077:'farther',20078:'farther',20079:'nearer',20080:null
   });
 });
 test('missing, malformed, nonfinite and coincident portals stay out of direction filters',()=>{

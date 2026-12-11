@@ -64,6 +64,8 @@ def main():
     parser.add_argument('--game', type=Path, default=GAME)
     parser.add_argument('--version', help='Resource manifest version (default: newest local manifest)')
     parser.add_argument('--output', type=Path, default=ROOT/'exports/map-fog')
+    parser.add_argument('--map-data', type=Path, default=ROOT/'exports/grab-eggs-data',
+                        help='Directory containing map-pool.json')
     args = parser.parse_args()
     game, output = args.game.resolve(), args.output.resolve()
     if output == game or game in output.parents:
@@ -96,7 +98,7 @@ def main():
     with zipfile.ZipFile(archive) as z:
         pmdata_sha = hashlib.sha256(z.read(MEMBER)).hexdigest()
     table = PMData(str(archive)).root['dungeon_fog_data']
-    map_ids = active_map_ids(ROOT/'exports/grab-eggs-data')
+    map_ids = active_map_ids(args.map_data)
     grids = {str(mid): plain(table[mid]) for mid in map_ids}
     distinct = {json.dumps(g, sort_keys=True) for g in grids.values()}
     if len(distinct) != 1:

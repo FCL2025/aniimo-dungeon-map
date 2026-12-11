@@ -1,7 +1,7 @@
 {
   "id": 20036,
   "name": "抢蛋大作战_随机地宫036",
-  "reference": "3(上左下假路).jpg",
+  "reference": "",
   "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20036.png",
   "displayMode": "single_base_map",
   "size": [
@@ -88,11 +88,11 @@
         91176289,
         91176330,
         91340157,
-        91340159
+        91340159,
+        91389608
       ],
       "templateId": 91051617,
       "supplementalSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -165,14 +165,14 @@
         91337700,
         91337701,
         91337702,
-        91337703
+        91337703,
+        91375990,
+        91389646
       ],
       "templateId": 91291249,
       "supplementalSandboxIds": [
-        91375990,
         91375997,
-        91376002,
-        91389646
+        91376002
       ]
     },
     {
@@ -375,10 +375,8 @@
         1157.828996282528,
         447.9527559055118
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -396,10 +394,8 @@
         689.4275092936804,
         1012.8031496062993
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -443,10 +439,8 @@
         1492.4014869888476,
         1039.7007874015749
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -748,10 +742,8 @@
         850.0223048327138,
         1120.3937007874015
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -788,7 +780,8 @@
       ],
       "templateId": 91062053,
       "supplementalSandboxIds": [
-        91406864
+        91406864,
+        91559082
       ]
     },
     {
@@ -823,11 +816,11 @@
         91176289,
         91176330,
         91340157,
-        91340159
+        91340159,
+        91389608
       ],
       "templateId": 91051617,
       "supplementalSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -863,11 +856,11 @@
         91176289,
         91176330,
         91340157,
-        91340159
+        91340159,
+        91389608
       ],
       "templateId": 91051617,
       "supplementalSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -987,10 +980,8 @@
         1318.4237918215613,
         1523.8582677165355
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1008,10 +999,8 @@
         1452.2527881040892,
         1322.1259842519685
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1205,10 +1194,8 @@
         1117.6802973977697,
         1254.8818897637796
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1346,10 +1333,8 @@
         983.8513011152417,
         1389.3700787401574
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1367,10 +1352,8 @@
         1760.0594795539034,
         1039.7007874015749
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1388,10 +1371,8 @@
         1559.3159851301116,
         1106.9448818897638
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1614,7 +1595,8 @@
       ],
       "templateId": 91293249,
       "supplementalSandboxIds": [
-        91380848
+        91380848,
+        91559109
       ]
     },
     {
@@ -2079,8 +2061,8 @@
         437.2268,
         969.3635
       ],
-      "provenance": "template_supplement",
-      "templateId": 91051617,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -4881,8 +4863,8 @@
         1758.9219,
         573.9009
       ],
-      "provenance": "template_supplement",
-      "templateId": 91291249,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -4927,8 +4909,8 @@
         1762.3346,
         619.358
       ],
-      "provenance": "template_supplement",
-      "templateId": 91291249,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 11001200090,
@@ -4976,8 +4958,8 @@
         1758.9219,
         573.9009
       ],
-      "provenance": "template_supplement",
-      "templateId": 91291249,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -5022,8 +5004,8 @@
         1762.3346,
         619.358
       ],
-      "provenance": "template_supplement",
-      "templateId": 91291249,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 11001200090,
@@ -10009,8 +9991,8 @@
         597.8216,
         686.9383
       ],
-      "provenance": "template_supplement",
-      "templateId": 91051617,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -10366,8 +10348,8 @@
         865.4796,
         1413.1745
       ],
-      "provenance": "template_supplement",
-      "templateId": 91051617,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,

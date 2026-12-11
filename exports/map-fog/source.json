@@ -1,13 +1,13 @@
 {
-  "created_at": "2026-11-10T20:46:18.068443+00:00",
+  "created_at": "2026-12-11T08:59:51.577348+00:00",
   "offlineOnly": true,
   "source": {
     "manifest": {
-      "version": "3887621",
-      "source": "F:\\Pawprint\\Aniimo\\game\\Aniimo_Data\\cvs\\res\\uab\\win\\DefaultPackage\\ManifestFiles\\PackageManifest_DefaultPackage_3887621.bytes",
-      "sha256": "58fda3a9550b05af3b8344649b11610843cf39c389124735857894b52a23916a",
-      "asset_count": 285455,
-      "bundle_count": 11292
+      "version": "4157649",
+      "source": "F:\\Pawprint\\Aniimo\\game\\Aniimo_Data\\cvs\\res\\uab\\win\\DefaultPackage\\ManifestFiles\\PackageManifest_DefaultPackage_4157649.bytes",
+      "sha256": "51c58de1c3ab7033009251582fca60a4227aaa2b936b739f9f0f67b23bfeadc5",
+      "asset_count": 310851,
+      "bundle_count": 14515
     },
     "material": "Assets/Res/XGUI/Panel/GameMod_GrabEggs/Mat/MI_UI_MapFog_GrabEgg.mat",
     "materialBundle": "mres_xgui_panel_exmat_0.uab",
@@ -25,9 +25,9 @@
       "format": 25
     },
     "pmdata": {
-      "archive": "F:\\Pawprint\\Aniimo\\game\\Aniimo_Data\\cvs\\res\\patchv2\\lua\\ver\\3887621\\LuaScripts.xdf",
+      "archive": "F:\\Pawprint\\Aniimo\\game\\Aniimo_Data\\cvs\\res\\patchv2\\lua\\ver\\4157649\\LuaScripts.xdf",
       "member": "xfs/luascripts/Common/Data/pmdata.bin",
-      "sha256": "fa3b3d997c5c1b553830a5e8383d4a86a9a135e9196816e4789ad1d31f48c8ac"
+      "sha256": "a29c0d2cd4b01d655eea8de71ceec3095858491cc0ad5322523a6b02a2122874"
     },
     "panelMasks": [
       "Assets/Res/XGUI/Panel/Map/Image/UI_Img_Map_Mask.png",
@@ -315,7 +315,17 @@
     20039,
     20040,
     20061,
-    20062
+    20062,
+    20071,
+    20072,
+    20073,
+    20074,
+    20075,
+    20076,
+    20077,
+    20078,
+    20079,
+    20080
   ],
   "files": {
     "UI_Img_Map_Fog_Texture.png": "7697e2171f47cca30fb458a76b0836fa570ab520165cb1005257ef928bb9a490"

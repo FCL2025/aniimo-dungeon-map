@@ -58,13 +58,16 @@ function pickerCopy(){
     check(button.querySelector('.manual-direction-count').textContent===(count?t('manual.count',{count}):t('manual.empty')),'count '+direction);
     if(!count)check(getComputedStyle(button).visibility==='hidden','empty direction '+direction);
   }
-  const hints={20031:'upLeft',20032:'right',20033:'right',20034:'down',20035:'upRight',20036:'leftLower',20037:'downRight',20038:'upRight',20039:'up',20040:'left',20061:'downLeft',20062:'upLeft'};
   for(const card of document.querySelectorAll('.manual-map-card')){
     check(card.getAttribute('aria-label')===t('map.name',{id:card.dataset.mapId}),'card label '+card.dataset.mapId);
-    check(card.querySelector('.manual-card-direction').textContent===t('manual.'+hints[card.dataset.mapId]),'card hint '+card.dataset.mapId);
+    const map=DUNGEON_DATA.maps.find(item=>String(item.id)===card.dataset.mapId);
+    const direction=ManualMapCore.direction(map),vector=ManualMapCore.vector(map);
+    const hint=direction==='left'&&vector.dy>vector.distance*.15?'leftLower':direction;
+    check(card.querySelector('.manual-card-direction').textContent===t('manual.'+hint),'card hint '+card.dataset.mapId);
     const nearby=card.querySelector('.manual-card-nearby'),distance=card.querySelector('.manual-card-distance');
     if(nearby)check(nearby.textContent===t('manual.nearby'),'nearby '+card.dataset.mapId);
-    if(distance)check(distance.textContent===t('manual.'+({20032:'nearer',20033:'farther',20035:'farther',20038:'nearer'}[card.dataset.mapId])),'distance '+card.dataset.mapId);
+    const distanceHint=ManualMapCore.distanceHint(map,DUNGEON_DATA.maps);
+    check((distance?.textContent??null)===(distanceHint?t('manual.'+distanceHint):null),'distance '+card.dataset.mapId);
   }
   const filter=document.querySelector('.manual-direction[aria-pressed=true]')?.dataset.direction;
   const cards=document.querySelectorAll('.manual-map-card').length;
@@ -96,7 +99,7 @@ async function centered(cdp,label){
     report.empty=await main.evaluate('[...document.querySelectorAll(".manual-direction:disabled")].map(button=>button.dataset.direction).sort()');
     assert(JSON.stringify(report.empty)===JSON.stringify([]),'Unexpected empty directions');
     await main.click('[data-direction="left"]');
-    assert(await main.evaluate('document.querySelectorAll(".manual-map-card").length===2'),'Left exits were collapsed into one map');
+    assert(await main.evaluate('document.querySelectorAll(".manual-map-card").length===3'),'Left exits were collapsed into one map');
     await main.shot('main-left-candidates');
     report.locales=[];
     for(const code of await main.evaluate('I18n.locales.map(locale=>locale.code)')){
@@ -127,7 +130,7 @@ async function centered(cdp,label){
     await main.click('#manual-map-button');await main.until('!document.getElementById("manual-map-all").disabled');
     await main.click('[data-direction="right"]');
     report.nearbyRight=await main.evaluate('[...document.querySelectorAll(".manual-map-card")].map(card=>Number(card.dataset.mapId))');
-    assert(JSON.stringify(report.nearbyRight)==='[20032,20033,20037,20038]','Adjacent right candidates missing');
+    assert(JSON.stringify(report.nearbyRight)==='[20032,20033,20075,20076,20037,20038]','Adjacent right candidates missing');
     assert(await main.evaluate('document.getElementById("map").value==="20039"'),'Direction filter changed the active map');
     report.portalComparison=await main.evaluate(`(()=>{const previews=[...document.querySelectorAll('.manual-map-preview')];return {boxes:previews.map(svg=>svg.getAttribute('viewBox')),entrances:previews.map(svg=>{const i=svg.querySelector('.manual-portal-entrance');return [Number(i.getAttribute('x'))+Number(i.getAttribute('width'))/2,Number(i.getAttribute('y'))+Number(i.getAttribute('height'))/2]})};})()`);
     assert(new Set(report.portalComparison.boxes).size===1&&report.portalComparison.entrances.every(p=>p[0]===0&&p[1]===0),'Portal comparison entrances or scales are not aligned');
@@ -135,16 +138,16 @@ async function centered(cdp,label){
     for(const code of report.locales){await main.evaluate(`I18n.setLocale(${JSON.stringify(code)})`);assert(!(await main.evaluate(`(${pickerCopy.toString()})()`)).length,'Adjacent/distance labels did not translate: '+code);}
     await main.evaluate('I18n.setLocale("zh-TW")');
     await main.click('#manual-map-terrain');
-    assert(await main.evaluate('document.querySelectorAll(".manual-map-terrain-image").length===4&&document.getElementById("map").value==="20039"'),'Terrain comparison changed selection or missed images');
+    assert(await main.evaluate('document.querySelectorAll(".manual-map-terrain-image").length===6&&document.getElementById("map").value==="20039"'),'Terrain comparison changed selection or missed images');
     await main.shot('main-right-terrain');
     await main.click('#manual-map-portals');await main.click('[data-map-id="20037"]');
     await main.until('!document.getElementById("manual-map-dialog").open&&document.getElementById("map").value==="20037"');
     await main.click('#manual-map-button');await main.until('!document.getElementById("manual-map-all").disabled');await main.click('#manual-map-all');
-    assert(await main.evaluate('document.querySelectorAll(".manual-map-card").length===12'),'All-maps fallback is incomplete');
+    assert(await main.evaluate('document.querySelectorAll(".manual-map-card").length===22'),'All-maps fallback is incomplete');
     assert(!(await main.evaluate(`(${pickerCopy.toString()})()`)).length,'All-maps labels did not translate');
     report.centering.push(await centered(main,'all maps'));
     report.newMaps=[];
-    for(const id of [20031,20033,20038,20061,20062]){
+    for(const id of [20071,20072,20073,20074,20075,20076,20077,20078,20079,20080]){
       if(!(await main.evaluate('document.getElementById("manual-map-dialog").open'))){
         await main.click('#manual-map-button');await main.click('#manual-map-all');
       }
@@ -238,10 +241,10 @@ async function centered(cdp,label){
       assert(await overlay.evaluate('getComputedStyle(document.getElementById("map-canvas")).visibility==="visible"'),'Selection did not restore the overlay map');
       await overlay.pointerClick('#manual-map-button');await overlay.until('!document.getElementById("manual-map-all").disabled');
       await overlay.pointerClick('[data-direction="right"]');
-      assert(await overlay.evaluate('document.querySelectorAll(".manual-map-card").length===4&&document.getElementById("map").value==="20040"'),'Right candidates auto-selected or missing at '+size);
+      assert(await overlay.evaluate('document.querySelectorAll(".manual-map-card").length===6&&document.getElementById("map").value==="20040"'),'Right candidates auto-selected or missing at '+size);
       await overlay.shot('overlay-right-'+size);
       await overlay.pointerClick('#manual-map-terrain');
-      assert(await overlay.evaluate('document.querySelectorAll(".manual-map-terrain-image").length===4'),'Terrain mode failed at '+size);
+      assert(await overlay.evaluate('document.querySelectorAll(".manual-map-terrain-image").length===6'),'Terrain mode failed at '+size);
       await overlay.pointerClick('[data-map-id="20038"]');await main.until('document.getElementById("map").value==="20038"');
       await overlay.until('!document.getElementById("manual-map-dialog").open');
     }

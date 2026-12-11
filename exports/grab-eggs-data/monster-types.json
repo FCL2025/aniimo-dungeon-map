@@ -353,7 +353,7 @@
         "8": true
       },
       "enablePresetBySubstr": "Eye",
-      "engageView": 25,
+      "engageView": 16,
       "enterClimbMinHeight": 1.5,
       "ethnicGroup": 1045,
       "ethnicGroupVisionType": 0,
@@ -398,6 +398,7 @@
         "1": 0.5,
         "7": 0.5
       },
+      "noRecoverHpOnLeaveCombat": 1,
       "nolmpPerceptGroupId": "PG_Simple_Circle_10",
       "normalAtkAbilityId": 14540004,
       "npcType": 1,
@@ -513,6 +514,280 @@
         "2": 2.5
       },
       "walkspeed_v": 1.2,
+      "weight": 6
+    }
+  },
+  "11026200090": {
+    "name": "雷雨蓬蓬羊頭目",
+    "englishName": "Raye Turbo Alpha",
+    "config": {
+      "BMI": 20,
+      "BossShowName": 1545046002,
+      "BrackerWidth": {
+        "1": -70,
+        "2": 70
+      },
+      "ElitePropId": 10025,
+      "EliteShowName": 1432054552,
+      "Param_ST_Alert": "PBT_Vision_Alert",
+      "Param_ST_Combat_Prepare": "PBT_Noop",
+      "Param_ST_Monster_AutoCombat": "ST_Monster_AutoCombat_Boss_10262_Egg",
+      "Param_ST_Sensed": "PBT_ReadyToFight",
+      "aggressiveness": -1,
+      "animController": "Map_Parmon_10262",
+      "animScaleInLowGravity": 6.5,
+      "atkCdInterval": 1.5,
+      "attackType": 2,
+      "attackWeight": 50,
+      "bTree": "SM_Monster_Root",
+      "babyCatchedBrotherEnterCombatType": 0,
+      "babySensedBrotherEnterCombatType": 0,
+      "baseFormPet": 1026200,
+      "behavGroupId": "BG_Wild_GrabEggs_Guard",
+      "bodyHeight": 1.5,
+      "bodyMatType": "flesh",
+      "bodySize": 0.74,
+      "brotherSensedEnterCombatType": 0,
+      "callFriendsMaxRange": 30,
+      "cameraDistModeId": 2,
+      "canBeCallFriends": 1,
+      "canBeLookAt": true,
+      "canFloat": true,
+      "canFly": 1,
+      "canGlide": 2,
+      "canJumpBack": true,
+      "canKnockFly": 1,
+      "canLookAt": true,
+      "canWalkBack": true,
+      "canWalkLeftOrRight": true,
+      "capturedBossModelScale": 1.2,
+      "catchOwnerCondInfo": {
+        "1": "Shiny",
+        "2": "Demonic",
+        "3": "TE_Wild_OneTime"
+      },
+      "catchOwnerType": 2,
+      "catchProbGroup": 103,
+      "catchProbRadio": 1.3,
+      "combatBgm": "Bgm_Battle_Chubbi_Boss",
+      "commonMountKey": "M_Parmon_10262Avatar",
+      "condition": 2134833009,
+      "dangerousValue": 10,
+      "defaultEffectWithPreset": "Eff_Parmon_1026101_Common_Thunder",
+      "defaultPet": 1026201,
+      "default_addprop": 8,
+      "delayDestroy": 2,
+      "destroyEffect": "Eff_Parmon_Die",
+      "disengageNoHitTime": 5,
+      "disengageView": 25,
+      "ecsBodyMaterialId": 69783666,
+      "editorDisplayPriority": 1,
+      "editorName": "抢蛋-蓬蓬羊头目（幽黯雷雨）",
+      "effectOffsetDemonic": {
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "effectOffsetShiny": {
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "effectResIDDemonic": "Eff_Pamon_Demonic_Small",
+      "effectResIDShiny": "Eff_Parmon_Shine_Small",
+      "effectScaleDemonic": 1,
+      "effectScaleShiny": 1,
+      "elementLevel": 3,
+      "elementLevels": {
+        "Electric": 2,
+        "Wind": 3
+      },
+      "elementType": {
+        "4": true,
+        "9": true
+      },
+      "enablePresetBySubstr": "Eye",
+      "engageView": 16,
+      "enterClimbMinHeight": 1.5,
+      "entityTag": {
+        "1": "TE_Wild_Demonic"
+      },
+      "ethnicGroup": 1026,
+      "ethnicGroupVisionType": 0,
+      "features": {
+        "1": "StickerFeature"
+      },
+      "fightCdInterval": 1,
+      "followRadius": 25,
+      "followWarnRadius": 2,
+      "footprintSfxLevel": 1,
+      "formId": 6,
+      "functionId": "SUP",
+      "genderRatio": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "goBackCd": 8,
+      "hateCoefficient": 2,
+      "height": 1.2,
+      "hitPosYByAttackBox": true,
+      "homeAbility": {
+        "1004": 2,
+        "1006": 3,
+        "1102": 3
+      },
+      "homeFoodCostSpeed": 10,
+      "iconName": "1026201",
+      "isCombatPrepareTrigger": false,
+      "isServerAI": 1,
+      "label": 18,
+      "lvType": 1,
+      "mainElementType": 9,
+      "mass": 25,
+      "maxAttackHeight": 1,
+      "maxKeepBoxDist": 12,
+      "modelHeight": 1.45,
+      "modelInfoRef": "$Parmon_10262.bytes",
+      "modelScaleRange": {
+        "1": 1.5,
+        "2": 1.5,
+        "3": 1.5
+      },
+      "monsterType": 2,
+      "moveLevel": 2,
+      "name": 1477099976,
+      "natureRatio": {
+        "1": 0.5,
+        "7": 0.5
+      },
+      "noRecoverHpOnLeaveCombat": 1,
+      "nolmpPerceptGroupId": "PG_Simple_Circle_10",
+      "normalAtkAbilityId": 12620000,
+      "npcType": 1,
+      "partnerEnterCombatDis": 10,
+      "partnerEnterCombatType": 0,
+      "patrolRange": 5,
+      "perceptFullBehavType": "Leave",
+      "perceptGroupId": "PG_GrabEggs_BirdGuardSense",
+      "petPrototypeId": 1026201,
+      "photoIdentifyIds": {},
+      "prefabResID": "$P_Parmon_1026201.prefab",
+      "preset": "BossRush_RedEyes_Frenel",
+      "propId": 20005,
+      "propId2": 20005,
+      "propId3": 200053,
+      "propId4": 20005,
+      "propId5": 200055,
+      "propId6": 200055,
+      "quality": 4,
+      "randomFormula": 105,
+      "recommendEquipment": {
+        "1": 551004,
+        "2": 552004,
+        "3": 553004,
+        "4": 551016,
+        "5": 552016,
+        "6": 553016
+      },
+      "recommendGemId": {
+        "1": 554010,
+        "2": 554022,
+        "3": 554034,
+        "4": 554046
+      },
+      "recommendGemType": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1,
+        "6": 2
+      },
+      "recommendPartners": {
+        "1": 1002300,
+        "2": 1014100
+      },
+      "recommend_addprop": {
+        "1": 8,
+        "2": 1,
+        "3": 7
+      },
+      "recommend_attr": {
+        "1": 2,
+        "2": 5
+      },
+      "recommend_userpercent": {
+        "1": 80,
+        "2": 15,
+        "3": 5
+      },
+      "refId": 11026200,
+      "resId": 10262,
+      "rigidbody": "Parmon_10262",
+      "robeggCatchDropId": 5050023,
+      "runspeedRange": {
+        "1": 4,
+        "2": 8
+      },
+      "runspeed_v": 4.7,
+      "scaleBoss": 2,
+      "scaleElite": 2,
+      "scanPetPosition": {
+        "1": 2102620001
+      },
+      "shinyStyleColorId": "P_Parmon_1026204",
+      "shiny_rate": 5e-05,
+      "sideWalkWeight": 50,
+      "sidewalkspeedRange": {
+        "1": 1,
+        "2": 2.5
+      },
+      "sidewalkspeed_v": 1.5,
+      "sizeLevel": 1003,
+      "skillCdInterval": 3,
+      "skillList": {
+        "1": 12620100,
+        "2": 12620130,
+        "3": 12620230,
+        "4": 12620240,
+        "5": 12620250,
+        "6": 12620260,
+        "7": 12620270,
+        "8": 12620300,
+        "9": 12620410,
+        "10": 12620520,
+        "11": 12620510,
+        "12": 12620601
+      },
+      "sleepDayTime": 2,
+      "species": 1,
+      "species_atk_mag_v": 110,
+      "species_atk_v": 110,
+      "species_bp_atk_v": 50,
+      "species_def_mag_v": 96,
+      "species_def_v": 80,
+      "species_ep_regen_force_v": 87,
+      "species_hp_max_v": 95,
+      "spriteIdAfterCatch": 1026200,
+      "stage": 3,
+      "stepHeightDown": 0.5,
+      "stepHeightUp": 0.5,
+      "turnSpeed": 300,
+      "uiName": "TURBO",
+      "useShinyModel": 1,
+      "use_randomtxt": 0,
+      "visualSize": 1,
+      "walkbackspeedRange": {
+        "1": 1,
+        "2": 2.5
+      },
+      "walkbackspeed_v": 1.5,
+      "walkspeedRange": {
+        "1": 1,
+        "2": 2.5
+      },
+      "walkspeed_v": 1.5,
+      "weather1": 2116019453,
       "weight": 6
     }
   }

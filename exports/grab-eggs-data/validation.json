@@ -1,72 +1,6 @@
 {
   "missingReferences": [
     [
-      20031,
-      2,
-      "sandbox",
-      91559109
-    ],
-    [
-      20031,
-      6,
-      "sandbox",
-      91559082
-    ],
-    [
-      20031,
-      37,
-      "sandbox",
-      91559109
-    ],
-    [
-      20031,
-      38,
-      "sandbox",
-      91349053
-    ],
-    [
-      20031,
-      46,
-      "sandbox",
-      91349053
-    ],
-    [
-      20031,
-      56,
-      "sandbox",
-      91454885
-    ],
-    [
-      20031,
-      56,
-      "sandbox",
-      91455048
-    ],
-    [
-      20031,
-      58,
-      "sandbox",
-      91454885
-    ],
-    [
-      20031,
-      58,
-      "sandbox",
-      91455048
-    ],
-    [
-      20031,
-      60,
-      "sandbox",
-      91349053
-    ],
-    [
-      20031,
-      61,
-      "sandbox",
-      91349053
-    ],
-    [
       20032,
       6,
       "sandbox",
@@ -97,24 +31,6 @@
       91327625
     ],
     [
-      20033,
-      30,
-      "sandbox",
-      91559082
-    ],
-    [
-      20033,
-      31,
-      "sandbox",
-      91559082
-    ],
-    [
-      20033,
-      36,
-      "sandbox",
-      91559082
-    ],
-    [
       20034,
       16,
       "sandbox",
@@ -157,24 +73,6 @@
       91145853
     ],
     [
-      20038,
-      20,
-      "sandbox",
-      91558974
-    ],
-    [
-      20038,
-      42,
-      "sandbox",
-      91558974
-    ],
-    [
-      20038,
-      56,
-      "sandbox",
-      91559109
-    ],
-    [
       20040,
       16,
       "sandbox",
@@ -191,114 +89,12 @@
       16,
       "sandbox",
       91145853
-    ],
-    [
-      20042,
-      4,
-      "sandbox",
-      91144958
-    ],
-    [
-      20042,
-      4,
-      "sandbox",
-      91145818
-    ],
-    [
-      20042,
-      4,
-      "sandbox",
-      91145853
-    ],
-    [
-      20043,
-      36,
-      "sandbox",
-      91327625
-    ],
-    [
-      20045,
-      4,
-      "sandbox",
-      91144958
-    ],
-    [
-      20045,
-      4,
-      "sandbox",
-      91145818
-    ],
-    [
-      20045,
-      4,
-      "sandbox",
-      91145853
-    ],
-    [
-      20048,
-      19,
-      "sandbox",
-      91144958
-    ],
-    [
-      20048,
-      19,
-      "sandbox",
-      91145818
-    ],
-    [
-      20048,
-      19,
-      "sandbox",
-      91145853
-    ],
-    [
-      20052,
-      8,
-      "sandbox",
-      91327625
-    ],
-    [
-      20053,
-      46,
-      "sandbox",
-      91327625
-    ],
-    [
-      20061,
-      6,
-      "sandbox",
-      91559082
-    ],
-    [
-      20061,
-      14,
-      "sandbox",
-      91558974
-    ],
-    [
-      20061,
-      25,
-      "sandbox",
-      91558974
     ],
     [
       20061,
       37,
       "sandbox",
       91327625
-    ],
-    [
-      20062,
-      14,
-      "sandbox",
-      91559109
-    ],
-    [
-      20062,
-      39,
-      "sandbox",
-      91559082
     ]
   ],
   "outsideImage": [],
@@ -306,7 +102,7 @@
     {
       "mapId": 20031,
       "rooms": 75,
-      "pins": 625,
+      "pins": 621,
       "portals": [
         {
           "kind": "entrance",
@@ -343,8 +139,8 @@
     },
     {
       "mapId": 20033,
-      "rooms": 52,
-      "pins": 754,
+      "rooms": 51,
+      "pins": 750,
       "portals": [
         {
           "kind": "entrance",
@@ -494,386 +290,6 @@
       ]
     },
     {
-      "mapId": 20041,
-      "rooms": 58,
-      "pins": 404,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20042,
-      "rooms": 52,
-      "pins": 390,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289002,
-          "roomId": 2,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293401,
-          "roomId": 1,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20043,
-      "rooms": 45,
-      "pins": 363,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289002,
-          "roomId": 2,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293401,
-          "roomId": 1,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20044,
-      "rooms": 77,
-      "pins": 441,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20045,
-      "rooms": 54,
-      "pins": 375,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289002,
-          "roomId": 2,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293401,
-          "roomId": 1,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20046,
-      "rooms": 49,
-      "pins": 347,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20047,
-      "rooms": 46,
-      "pins": 363,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289002,
-          "roomId": 2,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293401,
-          "roomId": 1,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20048,
-      "rooms": 47,
-      "pins": 386,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20049,
-      "rooms": 49,
-      "pins": 411,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20050,
-      "rooms": 39,
-      "pins": 481,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289002,
-          "roomId": 2,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293403,
-          "roomId": 3,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20051,
-      "rooms": 38,
-      "pins": 247,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289002,
-          "roomId": 2,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293401,
-          "roomId": 1,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20052,
-      "rooms": 53,
-      "pins": 210,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20053,
-      "rooms": 45,
-      "pins": 294,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289003,
-          "roomId": 3,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293404,
-          "roomId": 4,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20054,
-      "rooms": 37,
-      "pins": 297,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289005,
-          "roomId": 5,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293406,
-          "roomId": 6,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20055,
-      "rooms": 38,
-      "pins": 223,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289002,
-          "roomId": 2,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293401,
-          "roomId": 1,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20056,
-      "rooms": 32,
-      "pins": 185,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20057,
-      "rooms": 41,
-      "pins": 255,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289003,
-          "roomId": 3,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293404,
-          "roomId": 4,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20058,
-      "rooms": 59,
-      "pins": 395,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20059,
-      "rooms": 39,
-      "pins": 250,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289002,
-          "roomId": 2,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293401,
-          "roomId": 1,
-          "valid": true
-        }
-      ]
-    },
-    {
-      "mapId": 20060,
-      "rooms": 16,
-      "pins": 195,
-      "portals": [
-        {
-          "kind": "entrance",
-          "instanceId": 9104289001,
-          "roomId": 1,
-          "valid": true
-        },
-        {
-          "kind": "exit",
-          "instanceId": 9104293402,
-          "roomId": 2,
-          "valid": true
-        }
-      ]
-    },
-    {
       "mapId": 20061,
       "rooms": 43,
       "pins": 507,
@@ -912,20 +328,191 @@
       ]
     },
     {
-      "mapId": 29999,
-      "rooms": 9,
-      "pins": 249,
+      "mapId": 20071,
+      "rooms": 82,
+      "pins": 608,
       "portals": [
         {
           "kind": "entrance",
-          "instanceId": 9104289001,
+          "instanceId": 9104289012,
+          "roomId": 12,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132603,
+          "roomId": 3,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20072,
+      "rooms": 61,
+      "pins": 581,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9104289012,
+          "roomId": 12,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132603,
+          "roomId": 3,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20073,
+      "rooms": 79,
+      "pins": 501,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9167601249,
+          "roomId": 49,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132648,
+          "roomId": 48,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20074,
+      "rooms": 77,
+      "pins": 504,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9167601249,
+          "roomId": 49,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132648,
+          "roomId": 48,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20075,
+      "rooms": 104,
+      "pins": 585,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9167601201,
           "roomId": 1,
           "valid": true
         },
         {
           "kind": "exit",
-          "instanceId": 9104293402,
+          "instanceId": 9166132602,
           "roomId": 2,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20076,
+      "rooms": 113,
+      "pins": 626,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9167601201,
+          "roomId": 1,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132602,
+          "roomId": 2,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20077,
+      "rooms": 83,
+      "pins": 616,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9167601249,
+          "roomId": 49,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132648,
+          "roomId": 48,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20078,
+      "rooms": 81,
+      "pins": 625,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9167601249,
+          "roomId": 49,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132648,
+          "roomId": 48,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20079,
+      "rooms": 85,
+      "pins": 602,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9167601249,
+          "roomId": 49,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132648,
+          "roomId": 48,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "mapId": 20080,
+      "rooms": 92,
+      "pins": 649,
+      "portals": [
+        {
+          "kind": "entrance",
+          "instanceId": 9167601249,
+          "roomId": 49,
+          "valid": true
+        },
+        {
+          "kind": "exit",
+          "instanceId": 9166132648,
+          "roomId": 48,
           "valid": true
         }
       ]
@@ -936,46 +523,38 @@
       "mapId": 20032,
       "roomId": 3,
       "templateId": 91062053,
-      "jaccard": 0.9375,
+      "jaccard": 0.8823529411764706,
       "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20032,
-      "roomId": 8,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
+        91406864,
+        91559082
       ]
     },
     {
       "mapId": 20032,
       "roomId": 9,
       "templateId": 91062053,
-      "jaccard": 0.9375,
+      "jaccard": 0.8823529411764706,
       "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20032,
-      "roomId": 10,
-      "templateId": 91058907,
-      "jaccard": 0.9666666666666667,
-      "addedSandboxIds": [
-        91389330
+        91406864,
+        91559082
       ]
     },
     {
       "mapId": 20032,
       "roomId": 28,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
+      ]
+    },
+    {
+      "mapId": 20032,
+      "roomId": 29,
+      "templateId": 91062039,
+      "jaccard": 0.9629629629629629,
+      "addedSandboxIds": [
+        91558974
       ]
     },
     {
@@ -998,29 +577,10 @@
     },
     {
       "mapId": 20034,
-      "roomId": 3,
-      "templateId": 91058959,
-      "jaccard": 0.9666666666666667,
-      "addedSandboxIds": [
-        91389320
-      ]
-    },
-    {
-      "mapId": 20034,
-      "roomId": 4,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20034,
       "roomId": 13,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1037,9 +597,10 @@
       "mapId": 20034,
       "roomId": 53,
       "templateId": 91062053,
-      "jaccard": 0.9375,
+      "jaccard": 0.8823529411764706,
       "addedSandboxIds": [
-        91406864
+        91406864,
+        91559082
       ]
     },
     {
@@ -1071,20 +632,10 @@
     },
     {
       "mapId": 20035,
-      "roomId": 3,
-      "templateId": 91058907,
-      "jaccard": 0.9666666666666667,
-      "addedSandboxIds": [
-        91389330
-      ]
-    },
-    {
-      "mapId": 20035,
       "roomId": 6,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1092,9 +643,8 @@
       "mapId": 20035,
       "roomId": 17,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1120,27 +670,18 @@
       "mapId": 20035,
       "roomId": 79,
       "templateId": 91062053,
-      "jaccard": 0.9375,
+      "jaccard": 0.8823529411764706,
       "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20035,
-      "roomId": 80,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
+        91406864,
+        91559082
       ]
     },
     {
       "mapId": 20036,
       "roomId": 2,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1148,12 +689,10 @@
       "mapId": 20036,
       "roomId": 4,
       "templateId": 91291249,
-      "jaccard": 0.8181818181818182,
+      "jaccard": 0.9090909090909091,
       "addedSandboxIds": [
-        91375990,
         91375997,
-        91376002,
-        91389646
+        91376002
       ]
     },
     {
@@ -1187,18 +726,18 @@
       "mapId": 20036,
       "roomId": 25,
       "templateId": 91062053,
-      "jaccard": 0.9375,
+      "jaccard": 0.8823529411764706,
       "addedSandboxIds": [
-        91406864
+        91406864,
+        91559082
       ]
     },
     {
       "mapId": 20036,
       "roomId": 26,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1206,9 +745,8 @@
       "mapId": 20036,
       "roomId": 27,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1216,58 +754,47 @@
       "mapId": 20036,
       "roomId": 53,
       "templateId": 91293249,
-      "jaccard": 0.95,
+      "jaccard": 0.9047619047619048,
       "addedSandboxIds": [
-        91380848
+        91380848,
+        91559109
       ]
     },
     {
       "mapId": 20037,
       "roomId": 6,
       "templateId": 91062053,
-      "jaccard": 0.9375,
+      "jaccard": 0.8823529411764706,
       "addedSandboxIds": [
-        91406864
+        91406864,
+        91559082
       ]
     },
     {
       "mapId": 20037,
       "roomId": 24,
       "templateId": 91291249,
-      "jaccard": 0.8181818181818182,
+      "jaccard": 0.9090909090909091,
       "addedSandboxIds": [
-        91375990,
         91375997,
-        91376002,
-        91389646
+        91376002
       ]
     },
     {
       "mapId": 20037,
       "roomId": 45,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
-      ]
-    },
-    {
-      "mapId": 20037,
-      "roomId": 61,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
       ]
     },
     {
       "mapId": 20037,
       "roomId": 62,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1282,74 +809,38 @@
     },
     {
       "mapId": 20039,
-      "roomId": 1,
-      "templateId": 91058959,
-      "jaccard": 0.9666666666666667,
+      "roomId": 20,
+      "templateId": 91062039,
+      "jaccard": 0.9629629629629629,
       "addedSandboxIds": [
-        91389320
+        91558974
       ]
     },
     {
       "mapId": 20039,
-      "roomId": 24,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
+      "roomId": 42,
+      "templateId": 91062039,
+      "jaccard": 0.9629629629629629,
       "addedSandboxIds": [
-        91389306
+        91558974
       ]
     },
     {
       "mapId": 20039,
       "roomId": 49,
       "templateId": 91293249,
-      "jaccard": 0.95,
+      "jaccard": 0.9047619047619048,
       "addedSandboxIds": [
-        91380848
-      ]
-    },
-    {
-      "mapId": 20039,
-      "roomId": 55,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20039,
-      "roomId": 58,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20040,
-      "roomId": 3,
-      "templateId": 91058959,
-      "jaccard": 0.9666666666666667,
-      "addedSandboxIds": [
-        91389320
-      ]
-    },
-    {
-      "mapId": 20040,
-      "roomId": 4,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
+        91380848,
+        91559109
       ]
     },
     {
       "mapId": 20040,
       "roomId": 13,
       "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
+      "jaccard": 0.9473684210526315,
       "addedSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -1366,9 +857,10 @@
       "mapId": 20040,
       "roomId": 53,
       "templateId": 91062053,
-      "jaccard": 0.9375,
+      "jaccard": 0.8823529411764706,
       "addedSandboxIds": [
-        91406864
+        91406864,
+        91559082
       ]
     },
     {
@@ -1384,9 +876,10 @@
       "mapId": 20040,
       "roomId": 97,
       "templateId": 91293249,
-      "jaccard": 0.95,
+      "jaccard": 0.9047619047619048,
       "addedSandboxIds": [
-        91380848
+        91380848,
+        91559109
       ]
     },
     {
@@ -1397,776 +890,43 @@
       "addedSandboxIds": [
         91406455
       ]
-    },
-    {
-      "mapId": 20041,
-      "roomId": 3,
-      "templateId": 91058907,
-      "jaccard": 0.9666666666666667,
-      "addedSandboxIds": [
-        91389330
-      ]
-    },
-    {
-      "mapId": 20041,
-      "roomId": 4,
-      "templateId": 91291249,
-      "jaccard": 0.8181818181818182,
-      "addedSandboxIds": [
-        91375990,
-        91375997,
-        91376002,
-        91389646
-      ]
-    },
-    {
-      "mapId": 20041,
-      "roomId": 5,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20042,
-      "roomId": 5,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20042,
-      "roomId": 8,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20042,
-      "roomId": 9,
-      "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
-      "addedSandboxIds": [
-        91389608,
-        91407026
-      ]
-    },
-    {
-      "mapId": 20042,
-      "roomId": 25,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20043,
-      "roomId": 20,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20043,
-      "roomId": 37,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20044,
-      "roomId": 3,
-      "templateId": 91058907,
-      "jaccard": 0.9666666666666667,
-      "addedSandboxIds": [
-        91389330
-      ]
-    },
-    {
-      "mapId": 20044,
-      "roomId": 5,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20044,
-      "roomId": 6,
-      "templateId": 91291249,
-      "jaccard": 0.8181818181818182,
-      "addedSandboxIds": [
-        91375990,
-        91375997,
-        91376002,
-        91389646
-      ]
-    },
-    {
-      "mapId": 20044,
-      "roomId": 71,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20044,
-      "roomId": 72,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20045,
-      "roomId": 5,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20045,
-      "roomId": 6,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20045,
-      "roomId": 8,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20045,
-      "roomId": 9,
-      "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
-      "addedSandboxIds": [
-        91389608,
-        91407026
-      ]
-    },
-    {
-      "mapId": 20045,
-      "roomId": 11,
-      "templateId": 91305276,
-      "jaccard": 0.9411764705882353,
-      "addedSandboxIds": [
-        91380988
-      ]
-    },
-    {
-      "mapId": 20045,
-      "roomId": 25,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20046,
-      "roomId": 16,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20046,
-      "roomId": 25,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20046,
-      "roomId": 26,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20046,
-      "roomId": 41,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20046,
-      "roomId": 46,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20047,
-      "roomId": 20,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20047,
-      "roomId": 36,
-      "templateId": 91293249,
-      "jaccard": 0.95,
-      "addedSandboxIds": [
-        91380848
-      ]
-    },
-    {
-      "mapId": 20047,
-      "roomId": 37,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20048,
-      "roomId": 16,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20048,
-      "roomId": 18,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20048,
-      "roomId": 31,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20048,
-      "roomId": 33,
-      "templateId": 91058907,
-      "jaccard": 0.9666666666666667,
-      "addedSandboxIds": [
-        91389330
-      ]
-    },
-    {
-      "mapId": 20048,
-      "roomId": 35,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20048,
-      "roomId": 40,
-      "templateId": 91293249,
-      "jaccard": 0.95,
-      "addedSandboxIds": [
-        91380848
-      ]
-    },
-    {
-      "mapId": 20048,
-      "roomId": 41,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20049,
-      "roomId": 16,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20049,
-      "roomId": 18,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20049,
-      "roomId": 19,
-      "templateId": 91291249,
-      "jaccard": 0.8181818181818182,
-      "addedSandboxIds": [
-        91375990,
-        91375997,
-        91376002,
-        91389646
-      ]
-    },
-    {
-      "mapId": 20049,
-      "roomId": 31,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20049,
-      "roomId": 33,
-      "templateId": 91058907,
-      "jaccard": 0.9666666666666667,
-      "addedSandboxIds": [
-        91389330
-      ]
-    },
-    {
-      "mapId": 20049,
-      "roomId": 35,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20049,
-      "roomId": 41,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20050,
-      "roomId": 15,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20050,
-      "roomId": 24,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20050,
-      "roomId": 37,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20050,
-      "roomId": 38,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20051,
-      "roomId": 4,
-      "templateId": 91291249,
-      "jaccard": 0.8181818181818182,
-      "addedSandboxIds": [
-        91375990,
-        91375997,
-        91376002,
-        91389646
-      ]
-    },
-    {
-      "mapId": 20051,
-      "roomId": 5,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20052,
-      "roomId": 4,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20052,
-      "roomId": 5,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20052,
-      "roomId": 6,
-      "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
-      "addedSandboxIds": [
-        91389608,
-        91407026
-      ]
-    },
-    {
-      "mapId": 20053,
-      "roomId": 1,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20053,
-      "roomId": 2,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20054,
-      "roomId": 1,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20054,
-      "roomId": 2,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20054,
-      "roomId": 20,
-      "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
-      "addedSandboxIds": [
-        91389608,
-        91407026
-      ]
-    },
-    {
-      "mapId": 20054,
-      "roomId": 43,
-      "templateId": 91043276,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406455
-      ]
-    },
-    {
-      "mapId": 20054,
-      "roomId": 50,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20055,
-      "roomId": 5,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20055,
-      "roomId": 6,
-      "templateId": 91305276,
-      "jaccard": 0.9411764705882353,
-      "addedSandboxIds": [
-        91380988
-      ]
-    },
-    {
-      "mapId": 20056,
-      "roomId": 4,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20056,
-      "roomId": 5,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20056,
-      "roomId": 6,
-      "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
-      "addedSandboxIds": [
-        91389608,
-        91407026
-      ]
-    },
-    {
-      "mapId": 20056,
-      "roomId": 8,
-      "templateId": 91305276,
-      "jaccard": 0.9411764705882353,
-      "addedSandboxIds": [
-        91380988
-      ]
-    },
-    {
-      "mapId": 20057,
-      "roomId": 1,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20057,
-      "roomId": 2,
-      "templateId": 91062037,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389306
-      ]
-    },
-    {
-      "mapId": 20057,
-      "roomId": 30,
-      "templateId": 91293249,
-      "jaccard": 0.95,
-      "addedSandboxIds": [
-        91380848
-      ]
-    },
-    {
-      "mapId": 20057,
-      "roomId": 44,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20058,
-      "roomId": 29,
-      "templateId": 91291249,
-      "jaccard": 0.8181818181818182,
-      "addedSandboxIds": [
-        91375990,
-        91375997,
-        91376002,
-        91389646
-      ]
-    },
-    {
-      "mapId": 20058,
-      "roomId": 35,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20058,
-      "roomId": 36,
-      "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
-      "addedSandboxIds": [
-        91389608,
-        91407026
-      ]
-    },
-    {
-      "mapId": 20059,
-      "roomId": 5,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20059,
-      "roomId": 39,
-      "templateId": 91291249,
-      "jaccard": 0.8181818181818182,
-      "addedSandboxIds": [
-        91375990,
-        91375997,
-        91376002,
-        91389646
-      ]
-    },
-    {
-      "mapId": 20060,
-      "roomId": 4,
-      "templateId": 91043247,
-      "jaccard": 0.9333333333333333,
-      "addedSandboxIds": [
-        91406514
-      ]
-    },
-    {
-      "mapId": 20060,
-      "roomId": 5,
-      "templateId": 91051617,
-      "jaccard": 0.8947368421052632,
-      "addedSandboxIds": [
-        91389608,
-        91407026
-      ]
-    },
-    {
-      "mapId": 20060,
-      "roomId": 6,
-      "templateId": 91062053,
-      "jaccard": 0.9375,
-      "addedSandboxIds": [
-        91406864
-      ]
-    },
-    {
-      "mapId": 20060,
-      "roomId": 14,
-      "templateId": 91062057,
-      "jaccard": 0.9642857142857143,
-      "addedSandboxIds": [
-        91389627
-      ]
-    },
-    {
-      "mapId": 20060,
-      "roomId": 16,
-      "templateId": 91293249,
-      "jaccard": 0.95,
-      "addedSandboxIds": [
-        91380848
-      ]
     }
   ],
   "coordinateMethod": "room yaw/translation -> scene two-point calibration -> negate UI y",
-  "mapCount": 33,
+  "mapCount": 22,
   "counts": {
-    "entrance": 33,
-    "chest": 12114,
-    "cache": 1225,
-    "pot": 321,
-    "egg": 246,
-    "stellarys_boss": 124,
-    "challenge": 31,
+    "entrance": 22,
+    "chest": 11606,
+    "cache": 659,
+    "pot": 628,
+    "egg": 225,
+    "stellarys_boss": 62,
+    "challenge": 20,
     "rock_boss": 5,
-    "exit": 33,
-    "key_orange": 31,
-    "key_purple": 12,
-    "key_blue": 11
+    "exit": 22,
+    "key_orange": 57,
+    "raye_boss": 8
   },
   "monsterTypeIds": [
     11001200090,
+    11026200090,
     11080000101
   ],
   "bossCandidatesByDifficulty": {
-    "5": 67,
-    "6": 67
+    "5": 44,
+    "6": 44
   },
-  "candidateCount": 14186,
+  "candidateCount": 13314,
   "provenanceCounts": {
-    "scene_reference": 13970,
-    "template_supplement": 216
+    "scene_reference": 13277,
+    "template_supplement": 37
   },
   "missingSandboxIds": [
     91144958,
     91145818,
     91145853,
-    91327625,
-    91349053,
-    91454885,
-    91455048,
-    91558974,
-    91559082,
-    91559109
+    91327625
   ],
   "status": "complete_with_source_gaps",
-  "uniqueCandidateIds": 14186
+  "uniqueCandidateIds": 13314
 }

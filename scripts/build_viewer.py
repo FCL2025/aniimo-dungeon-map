@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / 'exports/grab-eggs-data'
 CATEGORIES = {
     'egg': '蛋巢', 'chest_gold': '金色寶箱', 'chest_glass': '琉璃寶箱',
-    'stellarys_boss': '首領級幽黯星法師', 'rock_boss': '頭目級岩球郎',
+    'stellarys_boss': '首領級幽黯星法師', 'rock_boss': '頭目級岩球郎', 'raye_boss': '雷雨蓬蓬羊頭目',
     'entrance': '入口', 'exit': '出口',
     'key_orange': '橙色鑰匙標記', 'challenge': '限時挑戰',
 }
@@ -115,6 +115,12 @@ def build(source=SOURCE):
     for file in (ROOT / 'scripts/data_viewer').iterdir():
         if file.is_file():
             shutil.copyfile(file, source / file.name)
+    index = source / 'index.html'
+    pve_version = data['source']['resourceVersion']
+    pvp_version = json.loads((ROOT/'exports/pvp-map/map.json').read_text(encoding='utf8'))['source']['resourceVersion']
+    html = index.read_text(encoding='utf8').replace('id="resource-versions"></footer>',
+        f'id="resource-versions">PVE 資源 {pve_version} · PVP 資源 {pvp_version}</footer>')
+    index.write_text(html, encoding='utf8')
     stage_app_icons(source)
     stage_i18n(source)
     stage_loot_ranking(source)

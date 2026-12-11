@@ -15,10 +15,10 @@ from extract_marker_icons import export_icons
 
 MAP_IDS = [*range(20031, 20063), 29999]
 DIFFICULTIES = {5: '惡夢', 6: '混沌'}
-BOSS_TYPES = {11001200090: 'stellarys_boss', 11080000101: 'rock_boss'}
+BOSS_TYPES = {11001200090: 'stellarys_boss', 11080000101: 'rock_boss', 11026200090: 'raye_boss'}
 CATEGORIES = {
     'egg': '蛋巢', 'chest': '寶箱', 'pot': '陶罐', 'cache': '其他搜刮點',
-    'stellarys_boss': '首領級幽黯星法師', 'rock_boss': '頭目級岩球郎',
+    'stellarys_boss': '首領級幽黯星法師', 'rock_boss': '頭目級岩球郎', 'raye_boss': '雷雨蓬蓬羊頭目',
     'entrance': '入口', 'exit': '出口', 'key_blue': '藍色鑰匙標記',
     'key_purple': '紫色鑰匙標記', 'key_orange': '橙色鑰匙標記', 'challenge': '限時挑戰',
 }
@@ -71,7 +71,9 @@ def scrub(value):
     return value
 
 
-def export(archive, output):
+def export(archive, output, map_ids=None, *, build_site=True):
+    map_ids = MAP_IDS if map_ids is None else map_ids
+    scope = dict(SCOPE, sceneIds=map_ids)
     output.mkdir(parents=True, exist_ok=True)
     (output/'maps').mkdir(exist_ok=True)
     pm = PMData(archive)
@@ -154,7 +156,7 @@ def export(archive, output):
     difficulty_records = {k: plain(root['dungeon_difficult_level_data'][3005][k]) for k in DIFFICULTIES}
     source = dict(archive=str(archive), resourceVersion=int(version), sha256=hashes,
                   rootTableCount=len(root), rootTableOffset=pm.root.pos,
-                  sourceScene=10000, offlineOnly=True, scope=SCOPE)
+                  sourceScene=10000, offlineOnly=True, scope=scope)
     dump(output/'source.json', source)
     dump(output/'difficulty.json', dict(difficulties=DIFFICULTIES, enums=enums,
          roomTypes=room_types, pveSceneId=3005, pvpSceneId=3004,
@@ -164,8 +166,8 @@ def export(archive, output):
                                      if k in {e['idInType'] for es in entities_by_sandbox.values() for _, e in es}})
     dump(output/'monster-types.json', {k: dict(name=loc(v['name']), englishName=loc_en(v['name']),
          config=scrub(plain(v))) for k, v in monster_types.items()})
-    dump(output/'display-policy.json', dict(scope=SCOPE,
-         sceneFloorConfigs={name: [mid for mid in MAP_IDS if mid in root[name]]
+    dump(output/'display-policy.json', dict(scope=scope,
+         sceneFloorConfigs={name: [mid for mid in map_ids if mid in root[name]]
                             for name in ('map_layer_level_data', 'map_level_config_data',
                                          'map_level_config_load_data')}))
 
@@ -183,7 +185,7 @@ def export(archive, output):
     validations = dict(missingReferences=[], outsideImage=[], mapChecks=[], templateMatches=[],
                        coordinateMethod='room yaw/translation -> scene two-point calibration -> negate UI y')
     used_sandbox_ids = set()
-    for map_id in MAP_IDS:
+    for map_id in map_ids:
         scene = root['scene_data'][map_id]
         rooms = root[f'Scene.{map_id}.scene_room_data']
         cal = calibration(scene)
@@ -309,7 +311,7 @@ def export(archive, output):
             bounds = im.getchannel('A').getbbox()
         record = dict(id=map_id, name=scene['name'], reference=ref_by_id.get(map_id, ''),
                       image=f'../grab-eggs-dungeons/preview/UI_Img_Map_{map_id}.png',
-                      displayMode=SCOPE['displayMode'],
+                      displayMode=scope['displayMode'],
                       size=vector(scene['mapUISize']), bounds=bounds, calibration=cal, rooms=room_records,
                       counts=counts, pins=pins)
         dump(output/'maps'/f'{map_id}.json', record)
@@ -319,8 +321,8 @@ def export(archive, output):
     # Narrow source rows used to produce the candidate dataset, allowing independent checks.
     dump(output/'source-tables.json', dict(
         templateRooms=scrub(plain(template_rooms)),
-        scenes={k: scrub(plain(root['scene_data'][k])) for k in MAP_IDS},
-        rooms={k: scrub(plain(root[f'Scene.{k}.scene_room_data'])) for k in MAP_IDS},
+        scenes={k: scrub(plain(root['scene_data'][k])) for k in map_ids},
+        rooms={k: scrub(plain(root[f'Scene.{k}.scene_room_data'])) for k in map_ids},
         sandboxes={k: scrub(plain(sandboxes[k])) for k in sorted(used_sandbox_ids)},
         resourceEntities={k: scrub(plain(v)) for k, v in entities.items()
                           if v['subType'] == 'ResourceBox' and v['sandboxId'] in used_sandbox_ids},
@@ -329,7 +331,7 @@ def export(archive, output):
                          and v['sandboxId'] in used_sandbox_ids},
         spawners={k: scrub(plain(v)) for k, v in spawners.items() if v['sandboxId'] in used_sandbox_ids},
         marks={k: scrub(plain(v)) for k, v in marks.items() if v['sandboxId'] in used_sandbox_ids},
-        portalConfigs={k: plain(root['digong_config_data'][k]) for k in MAP_IDS}))
+        portalConfigs={k: plain(root['digong_config_data'][k]) for k in map_ids}))
     discovered_boss_types = {int(entity['idInType']) for entity in entities.values()
                              if entity['subType'] == 'Puppet' and entity['sandboxId'] in used_sandbox_ids
                              and puppets.get(int(entity['idInType']), {}).get('monsterType') == 2}
@@ -362,8 +364,9 @@ def export(archive, output):
                            **dict(zip(['pixelX', 'pixelY'], p['pixel'])))
                 writer.writerow(row)
     # Keep the full audit exports; apply the same display policy as the desktop app.
-    from build_viewer import build
-    build(output)
+    if build_site:
+        from build_viewer import build
+        build(output)
     print(json.dumps({k: validations[k] for k in ('mapCount', 'candidateCount', 'counts',
                                                 'missingReferences', 'outsideImage')}, ensure_ascii=False))
 
@@ -372,5 +375,14 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--archive', default=DEFAULT_ARCHIVE)
     parser.add_argument('--output', type=Path, default=Path('exports/grab-eggs-data'))
+    parser.add_argument('--map-pool', type=Path, help='Limit the export to the selected map pool')
+    parser.add_argument('--skip-viewer', action='store_true', help='Export data without building the viewer')
     args = parser.parse_args()
-    export(args.archive, args.output)
+    map_ids = None
+    if args.map_pool:
+        pool = json.loads(args.map_pool.read_text(encoding='utf8'))
+        with zipfile.ZipFile(args.archive) as archive:
+            if hashlib.sha256(archive.read(MEMBER)).hexdigest() != pool['pmdataSha256']:
+                parser.error('Map pool and archive must come from the same data version')
+        map_ids = pool['mapIds']
+    export(args.archive, args.output, map_ids, build_site=not args.skip_viewer)

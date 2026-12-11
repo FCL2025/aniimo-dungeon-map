@@ -8,13 +8,14 @@
   assert([...el('route-number').options].map(o=>o.value).join(',')==='1,2','Missing route choices');
   assert(!el('route-guide')&&!el('route-steps'),'Removed segment controls remain');
   set('best-route',false);assert(window.getRouteSnapshot()===null,'Hidden route remains active');
-  const maps=[];
+  const maps=[];let variants=0;
   for(const map of DUNGEON_DATA.maps){
     set('map',map.id);
-    for(const difficulty of [5,6])for(const supplements of [false,true])for(const start of ['auto','entrance','exit'])for(const number of ['1','2']){
+    for(const difficulty of [5,6])for(const supplements of [false,true])for(const start of ['auto','entrance','exit'])for(const number of Object.keys(map.routes[supplements?'supplements':'direct'].selections[start])){
+      variants++;
       set('difficulty',difficulty);set('supplements',supplements);set('route-start',start);set('route-number',number);set('best-route',true);flush();
       const route=window.getRouteSnapshot();
-      assert(route?.mapId===map.id&&route.routeNumber===Number(number)&&route.chestCount>=3,'Wrong map, route or insufficient chest stops');
+      assert(route?.mapId===map.id&&route.routeNumber===Number(number)&&route.chestCount>=1,'Wrong map, route or insufficient chest stops');
       assert(!el('route-summary').hidden&&el('route-summary').textContent.includes(`${route.chestCount} 個琉璃候選`),'Route summary not updated');
       assert(start==='auto'||route.start===start,'Selected starting portal ignored');
       assert(route.stops[0].kind===route.start&&route.stops.at(-1).kind===route.end,'Wrong endpoints');
@@ -24,13 +25,16 @@
       assert(supplements||route.stops.every(s=>s.provenance==='scene_reference'),'Hidden supplements remain on route');
       const partner=map.routes[supplements?'supplements':'direct'].selections[start][number==='1'?'2':'1'];
       const rooms=r=>[...r.stops.filter(s=>s.kind==='glass').map(s=>s.roomId),...(r.optionalDoor?[r.optionalDoor.roomId]:[])];
-      assert(!rooms(route).some(room=>rooms(partner).includes(room)),'Routes share chest or door rooms');
-      assert(Math.abs(rooms(route).length-rooms(partner).length)<=1,'Unbalanced chest counts');
+      assert(el('route-number').options[1].disabled===(!partner&&number==='1'),'Route 2 availability');
+      if(partner){
+        assert(!rooms(route).some(room=>rooms(partner).includes(room)),'Routes share chest or door rooms');
+        assert(Math.abs(rooms(route).length-rooms(partner).length)<=1,'Unbalanced chest counts');
+      }
     }
     set('route-start','auto');
     maps.push({id:map.id,routes:Object.values(map.routes.supplements.selections.auto).map(r=>({number:r.routeNumber,start:r.start,end:r.end,chests:r.chestCount,optionalDoor:!!r.optionalDoor}))});
   }
-  set('map',20039);set('best-route',true);flush();
+  set('map',20039);set('route-number','2');set('best-route',true);flush();
   let routePaints=0,original=paintRoute;
   paintRoute=(context)=>{routePaints++;return original(context);};
   try{
@@ -43,5 +47,5 @@
   assert(saved.bestRoute===true&&saved.routeStart==='auto'&&saved.routeNumber==='2','Route preferences were not saved');
   set('best-route',false);flush();assert(window.getRouteSnapshot()===null&&el('route-summary').hidden,'Route did not hide');
   set('best-route',true);flush();
-  return window.routeChecks={passed:true,maps,variants:168,routePaintsDuringTracking:0,saved:true,toggle:true,segmentControlsRemoved:true};
+  return window.routeChecks={passed:true,maps,variants,routePaintsDuringTracking:0,saved:true,toggle:true,segmentControlsRemoved:true};
 })()

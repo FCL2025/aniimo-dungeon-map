@@ -1,7 +1,7 @@
 {
   "id": 20035,
   "name": "抢蛋大作战_随机地宫035",
-  "reference": "1(右牆房).jpg",
+  "reference": "",
   "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20035.png",
   "displayMode": "single_base_map",
   "size": [
@@ -121,12 +121,11 @@
         91144795,
         91144796,
         91144797,
-        91323572
+        91323572,
+        91389330
       ],
       "templateId": 91058907,
-      "supplementalSandboxIds": [
-        91389330
-      ]
+      "supplementalSandboxIds": []
     },
     {
       "id": 4,
@@ -220,11 +219,11 @@
         91176289,
         91176330,
         91340157,
-        91340159
+        91340159,
+        91389608
       ],
       "templateId": 91051617,
       "supplementalSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -615,11 +614,11 @@
         91176289,
         91176330,
         91340157,
-        91340159
+        91340159,
+        91389608
       ],
       "templateId": 91051617,
       "supplementalSandboxIds": [
-        91389608,
         91407026
       ]
     },
@@ -638,10 +637,8 @@
         336.8485465500108,
         1247.3645847348548
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -690,10 +687,8 @@
         451.0953446514569,
         1247.3645847348548
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1075,10 +1070,8 @@
         908.0825370572416,
         1304.8704096139907
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1339,10 +1332,8 @@
         736.7123399050723,
         1040.3436151699664
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -1779,10 +1770,8 @@
         1250.82293136158,
         1189.8587598557192
       ],
-      "sandboxIds": [
-        91110845
-      ],
-      "templateId": null,
+      "sandboxIds": [],
+      "templateId": 91110808,
       "supplementalSandboxIds": []
     },
     {
@@ -2111,7 +2100,8 @@
       ],
       "templateId": 91062053,
       "supplementalSandboxIds": [
-        91406864
+        91406864,
+        91559082
       ]
     },
     {
@@ -2156,12 +2146,11 @@
         91145700,
         91145732,
         91181197,
-        91325929
+        91325929,
+        91389627
       ],
       "templateId": 91062057,
-      "supplementalSandboxIds": [
-        91389627
-      ]
+      "supplementalSandboxIds": []
     }
   ],
   "counts": {
@@ -6781,8 +6770,8 @@
         1586.023,
         1356.5106
       ],
-      "provenance": "template_supplement",
-      "templateId": 91058907,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -6827,8 +6816,8 @@
         1606.7017,
         1349.3224
       ],
-      "provenance": "template_supplement",
-      "templateId": 91058907,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 11001200090,
@@ -8499,8 +8488,8 @@
         1373.8667,
         647.5213
       ],
-      "provenance": "template_supplement",
-      "templateId": 91051617,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -19845,8 +19834,8 @@
         1435.3886,
         945.689
       ],
-      "provenance": "template_supplement",
-      "templateId": 91051617,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -36710,8 +36699,8 @@
         1260.2483,
         1648.2377
       ],
-      "provenance": "template_supplement",
-      "templateId": 91062057,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 10,
@@ -36756,8 +36745,8 @@
         1231.5723,
         1616.9545
       ],
-      "provenance": "template_supplement",
-      "templateId": 91062057,
+      "provenance": "scene_reference",
+      "templateId": null,
       "status": "candidate",
       "spawnConfirmed": false,
       "typeId": 11001200090,

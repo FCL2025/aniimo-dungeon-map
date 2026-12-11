@@ -67,7 +67,11 @@ def read_manifest(game=GAME, version="3846247"):
         bundle["file"] = str(cached if cached.exists() else preloaded)
         bundles.append(bundle)
     if r.pos != len(raw):
-        raise ValueError(f"Unexpected trailing bytes: {len(raw) - r.pos}")
+        # New manifests append a BFD1 bundle index. The asset and bundle rows
+        # above still identify the texture source and its on-disk bundle.
+        remaining = len(raw) - r.pos
+        if remaining < 8 or remaining % 4 or r.take(4) != b"BFD1" or r.num("I") != len(bundles):
+            raise ValueError(f"Unknown manifest extension ({remaining} bytes)")
     for a in assets:
         if not all(0 <= i < len(bundles) for i in [a["bundle_id"], *a["dependencies"]]):
             raise ValueError("Invalid bundle reference")

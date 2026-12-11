@@ -31,7 +31,7 @@
   assert(getComputedStyle(document.querySelector('.route-setting')).display === 'none', 'PVE routes visible in PVP');
   if (el('tracking-button')) assert(getComputedStyle(el('tracking-button')).display === 'none', 'PVE tracking visible in PVP');
   el('mode-pve').click(); await wait(100);
-  assert(el('map').value === '20040' && el('map').options.length === 12, 'PVE map was not restored');
+  assert(el('map').value === '20040' && el('map').options.length === 22, 'PVE map was not restored');
   assert(getComputedStyle(el('difficulty').parentElement).display !== 'none', 'PVE difficulty hidden');
   assert(getComputedStyle(document.querySelector('.sidebar-guides')).display !== 'none', 'PVE guides did not return');
   if (el('help-button')) assert(getComputedStyle(el('help-button')).display !== 'none', 'PVE help did not return');

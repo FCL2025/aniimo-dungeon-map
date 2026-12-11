@@ -2,7 +2,7 @@
 
 [繁體中文](README.md) | **English**
 
-A Windows map companion for Aniimo's egg modes. The sidebar separates PVE and PVP: PVE covers 12 Nightmare and Chaos dungeons with chest, egg-nest, and boss markers, manual map selection, and player tracking. PVP shows six Egg Battle region maps with Source Cocoons, rare chests, Exquisite Relic Chests, and three team rally point types. Both modes support the transparent map overlay. Map data comes from game resource version 3846247.
+A Windows map companion for Aniimo's egg modes. The sidebar separates PVE and PVP: PVE covers 22 Nightmare and Chaos dungeons with chest, egg-nest, and boss markers, manual map selection, and player tracking. PVP shows six Egg Battle region maps with Source Cocoons, rare chests, Exquisite Relic Chests, and three team rally point types. Both modes support the transparent map overlay. PVE maps use game resource version `4157649`. PVP maps use `3846247`.
 
 **[Download Windows portable EXE](https://github.com/FCL2025/aniimo-dungeon-map/releases/latest/download/AniimoDungeonMap.exe)** · [Release notes and ZIP](https://github.com/FCL2025/aniimo-dungeon-map/releases/latest)
 
@@ -54,7 +54,7 @@ Set **Game resolution** in the sidebar to 1920×1080 for 16:9 (including 2560×1
 | **× / Esc** in the exit picker | Cancel selection and restore the previous map |
 | Language menu at the top of the sidebar | Change the language in both windows |
 
-For two-player chest routes, enable **Show suggested route**, use the same **Show inferred room markers** setting, and choose separate routes, 1 and 2. Open only your numbered chests. Orange dashed paths require a key; gold chests are not assigned to either route.
+For two-player chest routes, enable **Show suggested route**, use the same **Show inferred room markers** setting, and choose separate routes, 1 and 2. Open only your numbered chests. The app offers route 1 when a single unlocked glass chest candidate is reachable. Orange dashed paths require a key; gold chests are not assigned to either route.
 
 ## Before you play
 

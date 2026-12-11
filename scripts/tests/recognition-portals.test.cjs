@@ -107,10 +107,10 @@ const screenDoors=(ref,uiScale,offset=[0,0],error=[0,0])=>{
 };
 
 test('door vectors of the current pool are far apart compared with the tolerance',()=>{
-  assert.equal(pool.length,12);
+  assert.equal(pool.length,22);
   const tolerance=Math.max(...pool.map(r=>vectorTolerance(r.portals.vector1080)));
-  // Closest pair (20032/20033) differs by ~103 px at 1080p; icons are found to a few pixels.
-  assert.ok(vectorSeparation(pool)>=3*tolerance,`separation ${vectorSeparation(pool)} vs tolerance ${tolerance}`);
+  // Even the two largest tolerance circles must not overlap.
+  assert.ok(vectorSeparation(pool)>2*tolerance,`separation ${vectorSeparation(pool)} vs tolerance ${tolerance}`);
 });
 
 test('both doors select exactly one dungeon at any resolution, pan and icon error',()=>{

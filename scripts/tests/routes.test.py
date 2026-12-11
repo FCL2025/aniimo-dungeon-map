@@ -9,7 +9,7 @@ import unittest
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from build_routes import Floor, MAP_IDS, ROOT, paired_masks, prepare_plan, shortest_tours
+from build_routes import Floor, ROOT, active_map_ids, paired_masks, prepare_plan, shortest_tours
 
 
 class RouteTests(unittest.TestCase):
@@ -72,11 +72,11 @@ class RouteTests(unittest.TestCase):
         floor = Floor(image)
         self.assertNotIn(floor.snap([12, 12]), floor.distances(floor.snap([4, 4]))[0])
 
-    def test_all_seven_routes_and_optional_key_rooms(self):
+    def test_active_map_routes_and_optional_key_rooms(self):
         data = json.loads((ROOT/'app/routes.json').read_text(encoding='utf8'))
         self.assertEqual(data['version'], 3)
-        self.assertEqual(sorted(map(int, data['maps'])), list(MAP_IDS))
-        for mid in MAP_IDS:
+        self.assertEqual(sorted(map(int, data['maps'])), active_map_ids())
+        for mid in active_map_ids():
             record = json.loads((ROOT/f'exports/grab-eggs-data/maps/{mid}.json').read_text(encoding='utf8'))
             pins = {p['id']: p for p in record['pins']}
             locked_rooms = {p['roomId'] for p in pins.values() if p['category'] == 'key_orange'}
@@ -86,15 +86,16 @@ class RouteTests(unittest.TestCase):
                 self.assertEqual(set(family['selections']), {'auto', 'entrance', 'exit'})
                 prepared = {key: prepare_plan(record, floor, name == 'supplements', *key.split('-'))
                             for key in ['entrance-entrance', 'entrance-exit', 'exit-entrance', 'exit-exit']}
+                route_numbers = ['1'] if family['reachableChestCount'] == 1 else ['1', '2']
                 for start, pair in family['selections'].items():
-                    self.assertEqual(set(pair), {'1', '2'})
+                    self.assertEqual(list(pair), route_numbers)
                     for number, route in pair.items():
                         with self.subTest(map=mid, variant=name, start=start, route=number):
                             self.assertEqual(route['routeNumber'], int(number))
                             if start != 'auto':
                                 self.assertEqual(route['start'], start)
                             self.check_route(route, pins, locked_rooms, floor, name, record)
-                            self.assertGreaterEqual(route['chestCount'], min(4, family['reachableChestCount']//2))
+                            self.assertGreaterEqual(route['chestCount'], max(1, min(4, family['reachableChestCount']//2)))
                             # Independently solve only this player's reserved rooms.
                             assigned = {s['pinId'] for s in route['stops'][1:-1]}
                             best = math.inf
@@ -107,12 +108,14 @@ class RouteTests(unittest.TestCase):
                             self.assertAlmostEqual(route['distancePixels'], best, delta=.01)
                 # Different starting portals must still have disjoint ownership.
                 for first, second in itertools.product(family['selections'].values(), repeat=2):
+                    if '2' not in second:
+                        continue
                     a, b = first['1'], second['2']
                     self.assertFalse(self.rooms(a) & self.rooms(b))
                     self.assertLessEqual(abs(a['chestCount']-b['chestCount']), 1)
                     self.assertLessEqual(abs(len(self.rooms(a))-len(self.rooms(b))), 1)
                     self.assertLessEqual(abs(bool(a['optionalDoor'])-bool(b['optionalDoor'])), 1)
-                for number in ('1', '2'):
+                for number in route_numbers:
                     self.assertTrue(all(self.rooms(pair[number]) == self.rooms(family['selections']['auto'][number])
                                         for pair in family['selections'].values()))
 
@@ -122,7 +125,7 @@ class RouteTests(unittest.TestCase):
 
     def check_route(self, route, pins, locked_rooms, floor, name, record):
         chests = [pins[s['pinId']] for s in route['stops'] if s['kind'] == 'glass']
-        self.assertGreaterEqual(len(chests), 2)
+        self.assertTrue(chests)
         self.assertEqual(len(chests), route['chestCount'])
         self.assertEqual(len({p['roomId'] for p in chests}), len(chests))
         self.assertTrue(all(p['typeId'] == 2011 and p['roomId'] not in locked_rooms for p in chests))

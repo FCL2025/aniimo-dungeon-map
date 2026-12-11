@@ -21,13 +21,14 @@ HOLDOUT = {20036: 'real-20036-initial.png', 20039: 'real-20039-initial.png'}
 
 
 def capture(mid):
-    if mid in CAPTURES:
-        return CAPTURES[mid], False, Image.open(FIXTURES/CAPTURES[mid]).convert('RGB')
+    name = CAPTURES.get(mid) or HOLDOUT.get(mid)
+    if name is None or not (FIXTURES/name).is_file():
+        return None, False, None
+    image = Image.open(FIXTURES/name).convert('RGB')
     if mid in HOLDOUT:
-        image = Image.open(FIXTURES/HOLDOUT[mid]).convert('RGB')
         x, y = (image.width-SCREEN[0])//2, (image.height-SCREEN[1])//2
-        return HOLDOUT[mid], True, image.crop((x, y, x+SCREEN[0], y+SCREEN[1]))
-    return None, False, None
+        return name, True, image.crop((x, y, x+SCREEN[0], y+SCREEN[1]))
+    return name, False, image
 
 
 def comparison(real, synthetic, parts):
@@ -58,6 +59,8 @@ def main():
     renderer = Renderer()
     ids = args.maps or active_map_ids(DATA)
     args.output.mkdir(parents=True, exist_ok=True)
+    if args.fixtures:
+        FIXTURES.mkdir(parents=True, exist_ok=True)
     report = []
     for mid in ids:
         parts = {}

@@ -4,7 +4,7 @@ const categories=Object.fromEntries(Object.entries(data.categories).filter(([key
 const pvpCategories=data.pvpCategories||{};
 const $=id=>document.getElementById(id);
 const {msg,bind}=window.I18n;
-const colors={egg:'#f3d76d',chest_gold:'#dfb65b',chest_glass:'#9de9f4',stellarys_boss:'#87dcff',rock_boss:'#e9a66f',entrance:'#79e1c0',exit:'#ff8798',key_orange:'#ffb46e',challenge:'#82d2e5',cocoon:'#e8cb78',pvp_chest:'#f4ca63',pvp_purple_chest:'#bc92ee',team_pink:'#fa96bc',team_yellow:'#f4df75',team_blue:'#89d8e4'};
+const colors={egg:'#f3d76d',chest_gold:'#dfb65b',chest_glass:'#9de9f4',stellarys_boss:'#87dcff',rock_boss:'#e9a66f',raye_boss:'#f6d263',entrance:'#79e1c0',exit:'#ff8798',key_orange:'#ffb46e',challenge:'#82d2e5',cocoon:'#e8cb78',pvp_chest:'#f4ca63',pvp_purple_chest:'#bc92ee',team_pink:'#fa96bc',team_yellow:'#f4df75',team_blue:'#89d8e4'};
 const canvas=$('map-canvas'), ctx=canvas.getContext('2d');
 const mapLayer=document.createElement('canvas'),mapContext=mapLayer.getContext('2d');
 const pinLayer=document.createElement('canvas'),pinContext=pinLayer.getContext('2d');
@@ -49,7 +49,7 @@ for(const [key,asset] of Object.entries(data.icons.assets)){
   iconImages.set(key,icon);icon.src=asset.image;
 }
 function iconElement(key){const icon=document.createElement('img');icon.className='marker-icon';icon.src=data.icons.assets[key].image;icon.alt='';icon.setAttribute('aria-hidden','true');return icon;}
-function pinSize(pin){const primary=gameMode==='pvp'||['egg','entrance','exit','stellarys_boss','rock_boss'].includes(pin.category);const categoryScale=pin.category==='key_orange'?1.5:1;const overlayScale=document.body.classList.contains('overlay')?(window.overlaySizeRatio||1):1;return (primary?28:Math.min(22,Math.max(14,20*Math.sqrt(scale))))*Number($('icon-size').value)/100*categoryScale*overlayScale;}
+function pinSize(pin){const primary=gameMode==='pvp'||pin.isBoss||['egg','entrance','exit'].includes(pin.category);const categoryScale=pin.category==='key_orange'?1.5:1;const overlayScale=document.body.classList.contains('overlay')?(window.overlaySizeRatio||1):1;return (primary?28:Math.min(22,Math.max(14,20*Math.sqrt(scale))))*Number($('icon-size').value)/100*categoryScale*overlayScale;}
 window.addEventListener('overlay-size-changed',()=>draw());
 function renderIconSize(){const value=$('icon-size').value+'%';$('icon-size-value').value=value;$('icon-size').setAttribute('aria-valuetext',value);draw();}
 const mapLabel=map=>map.names?.[I18n.locale]||map.names?.['zh-TW']||msg('map.name',{id:map.id});
@@ -109,7 +109,10 @@ function candidatePins(){return current.pins.filter(p=>activeCategories()[p.cate
 function update(){
   if(!current)return;
   const routes=gameMode==='pve'?current.routes?.[$('supplements').checked?'supplements':'direct']:null;
-  route=routes?.selections?.[$('route-start').value]?.[$('route-number').value]||null;
+  const routeSelection=routes?.selections?.[$('route-start').value],number=$('route-number');
+  number.options[1].disabled=!!routeSelection&&!routeSelection['2'];
+  if(number.value==='2'&&number.options[1].disabled)number.value='1';
+  route=routeSelection?.[number.value]||null;
   const enabled=new Set([...document.querySelectorAll(`[data-game-mode="${gameMode}"] [data-category]:checked`)].map(x=>x.dataset.category));
   const candidates=candidatePins();visible=candidates.filter(p=>enabled.has(p.category)).sort((a,b)=>Number(b.category.startsWith('chest_'))-Number(a.category.startsWith('chest_')));
   for(const key of Object.keys(activeCategories()))$('count-'+key).textContent=candidates.filter(p=>p.category===key).length;

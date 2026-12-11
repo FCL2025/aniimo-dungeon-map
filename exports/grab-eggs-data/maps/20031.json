@@ -1,7 +1,7 @@
 {
   "id": 20031,
   "name": "抢蛋大作战_随机地宫031号",
-  "reference": "4通道巨圖.jpg",
+  "reference": "",
   "image": "../grab-eggs-dungeons/preview/UI_Img_Map_20031.png",
   "displayMode": "single_base_map",
   "size": [
@@ -1231,8 +1231,7 @@
         91292779,
         91292781,
         91292796,
-        91349051,
-        91349053
+        91349051
       ],
       "templateId": 91291002,
       "supplementalSandboxIds": []
@@ -1442,37 +1441,17 @@
         91292779,
         91292781,
         91292796,
-        91349051,
-        91349053
+        91349051
       ],
       "templateId": 91291002,
       "supplementalSandboxIds": []
     },
     {
       "id": 47,
-      "prefab": "$Level_Room_10_011.prefab",
-      "type": 5,
-      "depth": 6,
+      "prefab": "$Level_Room_10_009.prefab",
+      "type": 2,
+      "depth": 5,
       "yaw": 0,
-      "position": [
-        195,
-        0,
-        -159
-      ],
-      "pixel": [
-        276.82902244199323,
-        443.42204407234817
-      ],
-      "sandboxIds": [],
-      "templateId": 91144122,
-      "supplementalSandboxIds": []
-    },
-    {
-      "id": 48,
-      "prefab": "$Level_Room_10_012.prefab",
-      "type": 5,
-      "depth": 6,
-      "yaw": 90,
       "position": [
         215,
         0,
@@ -1482,16 +1461,45 @@
         399.3090528718144,
         320.9988547508094
       ],
-      "sandboxIds": [],
-      "templateId": 91144179,
+      "sandboxIds": [
+        91151664,
+        91151675,
+        91348477,
+        91348478
+      ],
+      "templateId": 91143440,
+      "supplementalSandboxIds": []
+    },
+    {
+      "id": 48,
+      "prefab": "$Level_Room_10_009.prefab",
+      "type": 2,
+      "depth": 5,
+      "yaw": 90,
+      "position": [
+        195,
+        0,
+        -159
+      ],
+      "pixel": [
+        276.82902244199323,
+        443.42204407234817
+      ],
+      "sandboxIds": [
+        91151664,
+        91151675,
+        91348477,
+        91348478
+      ],
+      "templateId": 91143440,
       "supplementalSandboxIds": []
     },
     {
       "id": 49,
-      "prefab": "$Level_Room_10_008.prefab",
-      "type": 1,
-      "depth": 6,
-      "yaw": 180,
+      "prefab": "$Level_Room_10_009.prefab",
+      "type": 2,
+      "depth": 5,
+      "yaw": 90,
       "position": [
         235,
         0,
@@ -1502,9 +1510,12 @@
         443.42204407234817
       ],
       "sandboxIds": [
-        91101444
+        91151664,
+        91151675,
+        91348477,
+        91348478
       ],
-      "templateId": 91101389,
+      "templateId": 91143440,
       "supplementalSandboxIds": []
     },
     {
@@ -1680,7 +1691,6 @@
         731.1165389779637
       ],
       "sandboxIds": [
-        91454885,
         91454862,
         91454867,
         91454949,
@@ -1689,11 +1699,14 @@
         91454913,
         91455014,
         91455030,
-        91455048,
         91455054,
-        91455068
+        91455068,
+        91582977,
+        91582982,
+        91583011,
+        91583017
       ],
-      "templateId": null,
+      "templateId": 91451554,
       "supplementalSandboxIds": []
     },
     {
@@ -1758,7 +1771,6 @@
         1171.8400205355028
       ],
       "sandboxIds": [
-        91454885,
         91454862,
         91454867,
         91454949,
@@ -1767,11 +1779,14 @@
         91454913,
         91455014,
         91455030,
-        91455048,
         91455054,
-        91455068
+        91455068,
+        91582977,
+        91582982,
+        91583011,
+        91583017
       ],
-      "templateId": null,
+      "templateId": 91451554,
       "supplementalSandboxIds": []
     },
     {
@@ -1793,8 +1808,7 @@
         91292779,
         91292781,
         91292796,
-        91349051,
-        91349053
+        91349051
       ],
       "templateId": 91291002,
       "supplementalSandboxIds": []
@@ -1818,8 +1832,7 @@
         91292779,
         91292781,
         91292796,
-        91349051,
-        91349053
+        91349051
       ],
       "templateId": 91291002,
       "supplementalSandboxIds": []
@@ -2248,7 +2261,7 @@
   ],
   "counts": {
     "entrance": 1,
-    "chest": 528,
+    "chest": 524,
     "cache": 46,
     "pot": 28,
     "egg": 12,
@@ -28485,206 +28498,6 @@
         },
         "6": {
           "1": 15101301
-        }
-      }
-    },
-    {
-      "id": "20031:49:entity:91101611",
-      "category": "chest",
-      "name": "豪華遺跡箱",
-      "roomId": 49,
-      "sourceId": 91101611,
-      "instanceId": 9110161149,
-      "sourceTable": "entity",
-      "sandboxId": 91101444,
-      "sandboxInstanceId": 9110144449,
-      "sandboxConfigType": 0,
-      "sandboxLevel": 0,
-      "graphId": 0,
-      "difficultyCandidates": [
-        5,
-        6
-      ],
-      "groupConfig": null,
-      "local": [
-        1.4,
-        0.48,
-        -3.44
-      ],
-      "world": [
-        233.6,
-        0.48,
-        -155.56
-      ],
-      "pixel": [
-        513.2155,
-        422.3653
-      ],
-      "provenance": "scene_reference",
-      "templateId": null,
-      "status": "candidate",
-      "spawnConfirmed": false,
-      "typeId": 2010,
-      "iconKey": "UI_Icon_MarkPoint_TreasureChest.png",
-      "quality": 5,
-      "spawnerId": 91101612,
-      "spawnType": 0,
-      "rewardGroups": {
-        "5": {
-          "1": 15101203
-        },
-        "6": {
-          "1": 15101303
-        }
-      }
-    },
-    {
-      "id": "20031:49:entity:91101614",
-      "category": "chest",
-      "name": "精緻遺跡寶箱",
-      "roomId": 49,
-      "sourceId": 91101614,
-      "instanceId": 9110161449,
-      "sourceTable": "entity",
-      "sandboxId": 91101444,
-      "sandboxInstanceId": 9110144449,
-      "sandboxConfigType": 0,
-      "sandboxLevel": 0,
-      "graphId": 0,
-      "difficultyCandidates": [
-        5,
-        6
-      ],
-      "groupConfig": null,
-      "local": [
-        -0.13,
-        0.48,
-        -0.78
-      ],
-      "world": [
-        235.13,
-        0.48,
-        -158.22
-      ],
-      "pixel": [
-        522.5852,
-        438.6475
-      ],
-      "provenance": "scene_reference",
-      "templateId": null,
-      "status": "candidate",
-      "spawnConfirmed": false,
-      "typeId": 2009,
-      "iconKey": "UI_Icon_MarkPoint_Chest.png",
-      "quality": 4,
-      "spawnerId": 91101615,
-      "spawnType": 0,
-      "rewardGroups": {
-        "5": {
-          "1": 15101202
-        },
-        "6": {
-          "1": 15101302
-        }
-      }
-    },
-    {
-      "id": "20031:49:entity:91144634",
-      "category": "chest",
-      "name": "豪華遺跡箱",
-      "roomId": 49,
-      "sourceId": 91144634,
-      "instanceId": 9114463449,
-      "sourceTable": "entity",
-      "sandboxId": 91101444,
-      "sandboxInstanceId": 9110144449,
-      "sandboxConfigType": 0,
-      "sandboxLevel": 0,
-      "graphId": 0,
-      "difficultyCandidates": [
-        5,
-        6
-      ],
-      "groupConfig": null,
-      "local": [
-        -3.47,
-        0.48,
-        -1.66
-      ],
-      "world": [
-        238.47,
-        0.48,
-        -157.34
-      ],
-      "pixel": [
-        543.0394,
-        433.2609
-      ],
-      "provenance": "scene_reference",
-      "templateId": null,
-      "status": "candidate",
-      "spawnConfirmed": false,
-      "typeId": 2010,
-      "iconKey": "UI_Icon_MarkPoint_TreasureChest.png",
-      "quality": 5,
-      "spawnerId": 91144633,
-      "spawnType": 0,
-      "rewardGroups": {
-        "5": {
-          "1": 15101203
-        },
-        "6": {
-          "1": 15101303
-        }
-      }
-    },
-    {
-      "id": "20031:49:entity:91144636",
-      "category": "chest",
-      "name": "豪華遺跡箱",
-      "roomId": 49,
-      "sourceId": 91144636,
-      "instanceId": 9114463649,
-      "sourceTable": "entity",
-      "sandboxId": 91101444,
-      "sandboxInstanceId": 9110144449,
-      "sandboxConfigType": 0,
-      "sandboxLevel": 0,
-      "graphId": 0,
-      "difficultyCandidates": [
-        5,
-        6
-      ],
-      "groupConfig": null,
-      "local": [
-        1.61,
-        0.48,
-        3.47
-      ],
-      "world": [
-        233.39,
-        0.48,
-        -162.47
-      ],
-      "pixel": [
-        511.9294,
-        464.6625
-      ],
-      "provenance": "scene_reference",
-      "templateId": null,
-      "status": "candidate",
-      "spawnConfirmed": false,
-      "typeId": 2010,
-      "iconKey": "UI_Icon_MarkPoint_TreasureChest.png",
-      "quality": 5,
-      "spawnerId": 91144635,
-      "spawnType": 0,
-      "rewardGroups": {
-        "5": {
-          "1": 15101203
-        },
-        "6": {
-          "1": 15101303
         }
       }
     },
